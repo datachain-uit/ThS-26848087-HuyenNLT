@@ -1,10 +1,15 @@
 # Coding_KLTN
 
-Code và kết quả thực nghiệm luận văn thạc sĩ: **conformal prediction cho định vị đa nguồn lan truyền, với bảo đảm theo số nguồn và theo cơ chế lan truyền**. Mọi kết quả chạy trên máy cá nhân (Windows, VS Code, CPU). Mỗi thí nghiệm có kế hoạch và tiêu chí khóa SHA-256 **trước** khi chạy chính thức.
+Code và kết quả thực nghiệm luận văn thạc sĩ: **conformal prediction cho định vị đa nguồn lan truyền, với bảo đảm theo số nguồn và theo cơ chế lan truyền**. Mọi kết quả chạy trên máy cá nhân (Windows, VS Code, CPU).
+
+> **Trạng thái kết quả (QĐ22, kỳ đánh giá 21/11/2026):** mọi kết quả từ 14/11 đến 20/11/2026 (E0, E0x, PK, PK2, J-K1 → J-K19b) chỉ là **thăm dò**. Các cụm "khóa trước", "đạt", "trượt" trong kế hoạch và báo cáo sinh tự động của các thí nghiệm này là cách đọc theo tiêu chí tự đặt, không phải kết quả xác nhận. Kết luận chính thức chỉ lấy từ thí nghiệm xác nhận có giao thức gửi giảng viên trước và được xác nhận.
+
+> **Lưu ý về thời điểm commit:** các commit đến hết ngày 21/11/2026 (kể cả 14 commit rạng sáng 21/11) được tạo sau khi chạy. Bằng chứng giao thức viết trước kết quả chỉ là hash và giờ khóa trong log cục bộ, không phải thời điểm commit. Từ 24/11/2026, mỗi lần chạy được commit riêng ngay sau khi chạy.
 
 - Báo cáo hướng đi: [`docs/BAO_CAO_HUONG_DI.md`](docs/BAO_CAO_HUONG_DI.md)
 - Mục lục thí nghiệm (mã J-K…, câu hỏi, kết luận, báo cáo): [`docs/MUC_LUC_THI_NGHIEM.md`](docs/MUC_LUC_THI_NGHIEM.md)
 - Đối chiếu SHA các file kế hoạch đã sửa chữ: [`docs/DOI_CHIEU_SHA.md`](docs/DOI_CHIEU_SHA.md)
+- Sai lệch so với hồ sơ đã khóa (SHA lệch, thư mục bổ sung): [`docs/DEVIATIONS.md`](docs/DEVIATIONS.md)
 
 ## Cấu trúc
 
@@ -18,10 +23,11 @@ Code và kết quả thực nghiệm luận văn thạc sĩ: **conformal predict
   6_E0x_so_cum_theo_so_nguon/
 2_huong_conformal_theo_so_nguon/        Giai đoạn 2 — hướng hiện tại
   0_tai_lap_Jian2026/            tái lập Jian et al. (AAAI 2026)
-  1_tap_du_doan_so_nguon/        PK
+  1_tap_du_doan_so_nguon/        PK, PK2
   2_chan_doan_phu_theo_k/        RQ1: JK1, JK2, JK3, JK10, JK11
   3_KSU_bao_dam_theo_k/          RQ2 (C1): JK4, JK5, JK6
   4_gia_cua_bao_dam/             RQ3: JK7, JK8, JK12, JK13, JK14
+  5_chat_luong_diem/             JK9
   6_do_ben/                      RQ4: JK15, JK16, JK17–18
   7_KSU_mk_ho_co_che/            RQ5 (C2): JK19, JK19b
   8_kiem_tra_doc_lap/            tính lại độc lập các số chính
@@ -43,7 +49,7 @@ Mỗi thư mục thí nghiệm theo cùng khuôn: `*_PLAN.md` (khóa trước) �
 
 ## Tên thư mục cũ → mới (21/11/2026)
 
-Kế hoạch và báo cáo viết trước ngày này (đã khóa SHA) còn ghi tên cũ:
+Kế hoạch và báo cáo viết trước ngày này còn ghi tên cũ:
 
 | Tên cũ | Tên mới |
 |---|---|
@@ -54,6 +60,7 @@ Kế hoạch và báo cáo viết trước ngày này (đã khóa SHA) còn ghi 
 | `5_E0_ho_so_da_thang` | `1_huong_cong_dong/5_E0_ho_so_cong_dong_da_thang` |
 | `6_E0x_so_cum_va_vung_dinh_danh` | `1_huong_cong_dong/6_E0x_so_cum_theo_so_nguon` |
 | `8_tai_lap_paper` | `2_huong_conformal_theo_so_nguon/0_tai_lap_Jian2026` |
+| `9_PK2_lech_mo_hinh` | `2_huong_conformal_theo_so_nguon/1_tap_du_doan_so_nguon/PK2_lech_mo_hinh` |
 | `7_PK_tap_du_doan_k` | `2_huong_conformal_theo_so_nguon/1_tap_du_doan_so_nguon/PK_tap_du_doan_k` |
 | `10_JK_dieu_kien_theo_k` | `2_huong_conformal_theo_so_nguon/2_chan_doan_phu_theo_k/JK1_phu_theo_k` |
 | `11_JK2_lap_lai` | `2_huong_conformal_theo_so_nguon/2_chan_doan_phu_theo_k/JK2_lap_lai` |
