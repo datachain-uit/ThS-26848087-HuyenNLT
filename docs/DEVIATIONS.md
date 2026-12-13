@@ -44,3 +44,8 @@ Các tệp ghi "không có bản .pyc cũ" chưa được kiểm chứng; sẽ k
 ## 2. Thư mục không được đưa lên trong commit ngày 21/11
 - `2_huong_conformal_theo_so_nguon/1_tap_du_doan_so_nguon/PK2_lech_mo_hinh/` (P-K2, NO-GO; chứa `pk2.py` mà J-K10, J-K11 và các thí nghiệm sau phụ thuộc): bổ sung 24/11, xem `GHI_CHU_HO_SO.md` trong thư mục.
 - `2_huong_conformal_theo_so_nguon/5_chat_luong_diem/JK9_xep_hang_lai/` (J-K9): bổ sung 24/11.
+
+## 3. Cách tính kích thước tập (phát hiện 13/12/2026)
+Khi ngưỡng vượt số nút nhiễm, code cũ gán kích thước tập bằng n (số nút của cả đồ thị). Bản `*_cap.py` chặn kích thước bởi số nút nhiễm và chỉ đổi cách đếm kích thước; tập dùng để xét phủ giữ nguyên, nên mọi kết quả về phủ không đổi.
+- Đã tính lại: J-K5 (KSU*/Union 0,52 → 0,60; C1, C2 vẫn 27/27; C3 1,41 → 1,43, vẫn trượt; kết luận vẫn MỘT PHẦN), J-K12 phần B (trung bình nhân KSU*/Union 0,562), TĐ1, TĐ2b.
+- Chưa tính lại: J-K12 phần A (6/18 thiết lập), J-K15, J-K16. Số kích thước của các thí nghiệm này trong báo cáo cũ vẫn theo cách tính cũ.
