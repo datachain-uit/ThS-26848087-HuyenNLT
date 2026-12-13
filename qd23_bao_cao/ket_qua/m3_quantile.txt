@@ -1,0 +1,20 @@
+== Ví dụ 1: n = 20, a = 0.10 (hai cách trùng nhau)
+độ sâu (đã sắp): [2, 4, 4, 7, 7, 12, 14, 15, 15, 19, 25, 26, 26, 28, 29, 31, 33, 34, 34, 36]
+tác giả: (ngưỡng, chỉ số) = (np.int64(34), 19)
+đúng   : (ngưỡng, chỉ số) = (np.int64(34), 19)
+
+== Ví dụ 2: n = 5, a = 0.10 (r > n)
+độ sâu (đã sắp): [7, 12, 29, 36, 38]
+tác giả: (np.int64(38), 6)  <- trả phần tử lớn nhất
+đúng   : (inf, 6)  <- +inf (cả đồ thị)
+
+== Ví dụ 3: sai số dấu phẩy động
+a = 0.1: các n ≤ 300 mà hai cách lệch chỉ số: [29, 69, 99, 129, 149, 189] (tổng 6)
+a = 0.05: các n ≤ 300 mà hai cách lệch chỉ số: [] (tổng 0)
+a = 0.02: các n ≤ 300 mà hai cách lệch chỉ số: [149] (tổng 1)
+n = 29, a = 0.10: (1-a)(1+1/n)*n = 27.000000000000004;  (1-a)(n+1) = 27.0
+
+== Ngưỡng nhóm nhỏ: n lớn nhất mà r > n
+a = 0.1: r > n khi n ≤ 8
+a = 0.05: r > n khi n ≤ 18
+a = 0.02: r > n khi n ≤ 48
