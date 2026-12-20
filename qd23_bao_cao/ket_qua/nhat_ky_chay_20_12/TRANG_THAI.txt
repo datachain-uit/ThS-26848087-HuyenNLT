@@ -1,0 +1,52 @@
+19/12 18:26 bắt đầu m7
+19/12 18:27 xong m7 rc=0 (0.5 phút)
+19/12 18:27 bắt đầu jk19b_cap_smoke
+19/12 18:27 xong jk19b_cap_smoke rc=1 (0.3 phút)
+19/12 18:29 bắt đầu jk19b_cap_smoke
+19/12 18:29 xong jk19b_cap_smoke rc=0 (0.3 phút)
+19/12 18:29 bắt đầu m6_jk4_tac_gia
+19/12 18:33 --- khởi động lại: 2 hàng đợi song song (Q1 tính lại, Q2 tác động phân vị)
+19/12 18:33 bắt đầu jk19b_cap
+19/12 18:33 bắt đầu m6_jk4_tac_gia
+19/12 19:05 xong m6_jk4_tac_gia rc=0 (31.2 phút)
+19/12 19:05 bắt đầu m6_jk4_chuan
+19/12 19:27 xong m6_jk4_chuan rc=0 (22.7 phút)
+19/12 19:27 bắt đầu m6_jk1_tac_gia
+19/12 19:28 xong m6_jk1_tac_gia rc=0 (0.6 phút)
+19/12 19:28 bắt đầu m6_jk1_chuan
+19/12 19:29 xong m6_jk1_chuan rc=0 (0.6 phút)
+19/12 19:29 bắt đầu m6_jk2_tac_gia
+19/12 19:33 xong m6_jk2_tac_gia rc=0 (4.9 phút)
+19/12 19:33 bắt đầu m6_jk2_chuan
+19/12 19:38 xong m6_jk2_chuan rc=0 (5.0 phút)
+19/12 19:38 bắt đầu m6_jk3_tac_gia
+19/12 19:50 xong m6_jk3_tac_gia rc=0 (11.2 phút)
+19/12 19:50 bắt đầu m6_jk3_chuan
+19/12 20:00 xong m6_jk3_chuan rc=0 (10.2 phút)
+19/12 20:06 xong jk19b_cap rc=0 (92.8 phút)
+19/12 20:06 bắt đầu jk13_cap
+19/12 20:06 xong jk13_cap rc=1 (0.0 phút)
+19/12 20:06 bắt đầu jk14_cap
+19/12 20:06 bắt đầu picfc4 highSchool (RAM trống 3749 MB)
+19/12 20:06 xong jk14_cap rc=1 (0.0 phút)
+19/12 20:06 bắt đầu v3_cap
+19/12 21:06 xong v3_cap rc=0 (59.3 phút)
+19/12 21:06 bắt đầu jk19_cap
+19/12 21:06 xong picfc4 highSchool rc=0
+19/12 21:06 bắt đầu picfc4 sfhh (RAM trống 4013 MB)
+19/12 21:58 xong picfc4 sfhh rc=0
+19/12 21:58 bắt đầu picfc4 bkFratB (RAM trống 3492 MB)
+19/12 22:37 xong picfc4 bkFratB rc=0
+19/12 22:37 bắt đầu jk13_cap (lần 2, đã sửa đường dẫn)
+19/12 22:37 xong jk13_cap rc=1 (0.0 phút)
+19/12 22:37 bắt đầu jk14_cap (lần 2, đã sửa đường dẫn)
+19/12 22:37 xong jk14_cap rc=1 (0.0 phút)
+19/12 22:40 bắt đầu jk13_cap (lần 3)
+19/12 23:36 xong jk19_cap rc=0 (150.8 phút)
+19/12 23:56 xong jk13_cap rc=0 (76.3 phút)
+19/12 23:56 bắt đầu jk14_cap (lần 3)
+20/12 01:00 xong jk14_cap rc=0 (64.0 phút)
+20/12 01:00 đổi tên MD→Union trong 4_gia_cua_bao_dam/JK13_LDCP/results_cap/JK13_REPORT.md
+20/12 01:00 đổi tên MD→Union trong 4_gia_cua_bao_dam/JK14_LDCP_v2/results_cap/JK14_REPORT.md
+20/12 01:00 đổi tên MD→Union trong 7_KSU_mk_ho_co_che/JK19_JK19b/results_cap/JK19b_REPORT.md
+20/12 01:00 đổi tên MD→Union trong 7_KSU_mk_ho_co_che/JK19_JK19b/results_cap/JK19_REPORT.md

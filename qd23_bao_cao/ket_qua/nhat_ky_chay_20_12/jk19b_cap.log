@@ -1,0 +1,22 @@
+[18:34] ('lfr10k_mu0.1_0', 50, 0)
+[18:38] ('lfr10k_mu0.1_0', 200, 0)
+[18:54] ('cora_ml', 50, 0)
+[18:57] ('cora_ml', 200, 0)
+[19:10] ('lfr10k_mu0.1_0', 50, 1)
+[19:13] ('lfr10k_mu0.1_0', 200, 1)
+[19:22] ('cora_ml', 50, 1)
+[19:25] ('cora_ml', 200, 1)
+[19:38] ('lfr10k_mu0.1_0', 50, 2)
+[19:42] ('lfr10k_mu0.1_0', 200, 2)
+[19:51] ('cora_ml', 50, 2)
+[19:55] ('cora_ml', 200, 2)
+# J-K19b — báo cáo (sinh tự động)
+
+19/12/2026 20:06. Linux, Python 3.10.12. SHA {'JK19b_PLAN.md': '894104f0102f7fbf', 'jk19b_cap.py': '1934db9f701bb23e'}. Thời gian lượt này 92 phút.
+
+## Kết luận: **J-K19 ĐẠT — đóng góp phương pháp cho bản journal**
+
+- Lượt chạy được: 12/12; bộ trong họ: 36/36
+- V1: KSU*-mk ≥ 0,88 ở 36/36, thấp nhất 0.893 → đạt
+- Kiểm cài đặt: O ≥ 0,88 ở 34/36 → đạt
+- V2: KSU*-mk nhỏ hơn MD-mk ở 36/36 → đạt

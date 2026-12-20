@@ -1,0 +1,40 @@
+== (a) Dữ liệu tác giả: nguồn ⊂ nút nhiễm quan sát (inputs ≠ 0)
+highSchool R0 1-15: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+highSchool R0 11-25: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+highSchool R0 21-35: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+sfhh R0 1-15: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+sfhh R0 11-25: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+sfhh R0 21-35: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+bkFratB R0 1-15: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+bkFratB R0 11-25: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+bkFratB R0 21-35: 8000 mẫu, 0 mẫu có nguồn ngoài vùng quan sát; giá trị inputs gặp: [0, 1, 2]
+
+== (b) Mô phỏng SI/IC/SIR (hàm sinh của J-K11, dùng lại ở J-K13/14/17/19): nguồn ⊂ vùng nhiễm
+lfr10k_mu0.1_0 SI I=50: 400 mẫu chấp nhận (sau 400 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.1_0 IC I=50: 400 mẫu chấp nhận (sau 430 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.1_0 SIR I=50: 400 mẫu chấp nhận (sau 403 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.1_0 SI I=200: 400 mẫu chấp nhận (sau 400 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.1_0 IC I=200: 400 mẫu chấp nhận (sau 443 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.1_0 SIR I=200: 400 mẫu chấp nhận (sau 401 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.3_0 SI I=50: 400 mẫu chấp nhận (sau 400 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.3_0 IC I=50: 400 mẫu chấp nhận (sau 444 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.3_0 SIR I=50: 400 mẫu chấp nhận (sau 400 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.3_0 SI I=200: 400 mẫu chấp nhận (sau 400 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.3_0 IC I=200: 400 mẫu chấp nhận (sau 430 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+lfr10k_mu0.3_0 SIR I=200: 400 mẫu chấp nhận (sau 402 lần thử), 0 mẫu có nguồn ngoài vùng nhiễm
+
+== (c) J-K18: che q nút nhiễm (hàm mask của jk17), vùng nhiễm 50
+lfr10k_mu0.1_0 SI q=0.05: 31.3% mẫu có ≥ 1 nguồn bị che; 0.1% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+lfr10k_mu0.1_0 SI q=0.15: 65.1% mẫu có ≥ 1 nguồn bị che; 0.7% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+lfr10k_mu0.1_0 IC q=0.05: 33.4% mẫu có ≥ 1 nguồn bị che; 0.2% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+lfr10k_mu0.1_0 IC q=0.15: 69.5% mẫu có ≥ 1 nguồn bị che; 0.7% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+lfr10k_mu0.1_0 SIR q=0.05: 32.4% mẫu có ≥ 1 nguồn bị che; 0.2% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+lfr10k_mu0.1_0 SIR q=0.15: 65.7% mẫu có ≥ 1 nguồn bị che; 1.1% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+cora_ml SI q=0.05: 33.1% mẫu có ≥ 1 nguồn bị che; 0.2% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+cora_ml SI q=0.15: 64.7% mẫu có ≥ 1 nguồn bị che; 1.0% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+cora_ml IC q=0.05: 35.6% mẫu có ≥ 1 nguồn bị che; 0.3% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+cora_ml IC q=0.15: 71.2% mẫu có ≥ 1 nguồn bị che; 0.8% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+cora_ml SIR q=0.05: 33.5% mẫu có ≥ 1 nguồn bị che; 0.3% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+cora_ml SIR q=0.15: 66.2% mẫu có ≥ 1 nguồn bị che; 1.1% mẫu không thể phủ trong vùng quan sát (pow 0,3)
+
+Hệ quả: ở (c), độ sâu của nguồn bị che = n (jk8.depth) nên mẫu chỉ được tính là phủ khi tập dự đoán là 'cả đồ thị'; khi đó kích thước đúng là n, không phải |I quan sát|. Cách đếm min(m, |I|) KHÔNG áp dụng được cho J-K18.

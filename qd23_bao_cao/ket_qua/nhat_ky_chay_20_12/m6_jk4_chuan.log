@@ -1,0 +1,30 @@
+J-K4 start 19:05:07 SHA {'JK4_PLAN.md': '3d8cba2c1c8f2e5e', 'jk4.py': '7fb4d07dadbb1e61'}
+  highSchool R0 1-15 recall xong
+  highSchool R0 1-15 prec xong
+  highSchool R0 1-15 min xong
+  highSchool R0 11-25 recall xong
+  highSchool R0 11-25 prec xong
+  highSchool R0 11-25 min xong
+  highSchool R0 21-35 recall xong
+  highSchool R0 21-35 prec xong
+  highSchool R0 21-35 min xong
+  sfhh R0 1-15 recall xong
+  sfhh R0 1-15 prec xong
+  sfhh R0 1-15 min xong
+  sfhh R0 11-25 recall xong
+  sfhh R0 11-25 prec xong
+  sfhh R0 11-25 min xong
+  sfhh R0 21-35 recall xong
+  sfhh R0 21-35 prec xong
+  sfhh R0 21-35 min xong
+  bkFratB R0 1-15 recall xong
+  bkFratB R0 1-15 prec xong
+  bkFratB R0 1-15 min xong
+  bkFratB R0 11-25 recall xong
+  bkFratB R0 11-25 prec xong
+  bkFratB R0 11-25 min xong
+  bkFratB R0 21-35 recall xong
+  bkFratB R0 21-35 prec xong
+  bkFratB R0 21-35 min xong
+done: KS-U CÓ BẢO ĐẢM, KIỂM CHỨNG; WCP GIẢI QUYẾT ĐƯỢC PHẦN LỚN
+TOM_TAT {'thi_nghiem': 'jk4', 'bien_the': 'chuan', 'so_lan_goi': 145470, 'so_lan_r_gt_n': 0, 'theo_muc_alpha': {}, 'n_cua_nhom_nho': {}}
