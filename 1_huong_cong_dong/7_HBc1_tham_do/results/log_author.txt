@@ -1,0 +1,10 @@
+H-Bc1 author bắt đầu 2026-12-16 01:14:41 SHA giao thức 15c758cc0786bd2f SHA code c59b9670f086fc51
+highSchool R1-15 xong 58s
+highSchool R11-25 xong 58s
+highSchool R21-35 xong 65s
+sfhh R1-15 xong 66s
+sfhh R11-25 xong 54s
+sfhh R21-35 xong 42s
+bkFratB R1-15 xong 29s
+bkFratB R11-25 xong 33s
+bkFratB R21-35 xong 31s

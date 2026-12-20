@@ -1,0 +1,8 @@
+B1 bkFratB bắt đầu 2026-12-19 17:55:01 SHA {'GIAO_THUC_B1_45.md': '56b88578bae3f14b', 'picfc_b1_45.py': '02beccfe9a6f9b23', 'picfc3.py': 'fc4c12765a14116f', 'fcport.py': 'a7a1faf37e4d5db0'}
+  bkFratB R1-15 pow 0.3: g/k 1.241 [1.246] | worst-g: FC_k 0.878 FC_g 0.935 Union_k 0.883 | FC_g/Union_g 0.815 (2181s)
+  bkFratB R1-15 pow 1.0: g/k 1.035 [1.041] | worst-g: FC_k 0.905 FC_g 0.969 Union_k 0.900 | FC_g/Union_g 0.990 (4599s)
+  bkFratB R11-25 pow 0.3: g/k 1.408 [1.415] | worst-g: FC_k 0.877 FC_g 0.951 Union_k 0.899 | FC_g/Union_g 1.066 (3958s)
+  bkFratB R11-25 pow 1.0: g/k 1.030 [1.035] | worst-g: FC_k 0.911 FC_g 0.954 Union_k 0.908 | FC_g/Union_g 0.998 (6536s)
+  bkFratB R21-35 pow 0.3: g/k 1.332 [1.338] | worst-g: FC_k 0.892 FC_g 0.940 Union_k 0.889 | FC_g/Union_g 0.999 (2986s)
+  bkFratB R21-35 pow 1.0: g/k 1.017 [1.020] | worst-g: FC_k 0.912 FC_g 0.953 Union_k 0.900 | FC_g/Union_g 1.000 (4806s)
+xong

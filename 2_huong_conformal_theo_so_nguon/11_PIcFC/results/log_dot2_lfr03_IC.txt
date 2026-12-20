@@ -1,0 +1,9 @@
+PIc-FC LFR lfr_mu0.3_0:IC bắt đầu 2026-12-18 20:11:35 SHA {'GIAO_THUC_DOT2.md': 'd9d63b812f3e0b44', 'picfc3.py': 'fc4c12765a14116f', 'picfc_lfr.py': '7ad9a2d2cfc605cb', 'fcport.py': 'a7a1faf37e4d5db0'}
+ đã mô phỏng 3 thế giới
+  w9500 pow 0.3: FC wk 0.905 meanK 0.953 (PIc 0.964) | FC/Union 0.498 [0.505] FC/QR+ 0.744 [0.751] FC/PIc 0.949 [0.952] FC/O 1.23 FC/MDCP 0.362 [0.367] MDCP wk 1.000 MDCP/Union 1.376 FC/M1b 0.362 [0.367] M1b/Union 1.376 wkM1b 1.000 -> ĐẠT/ĐẠT+ (467s, 4.6 ms/điểm)
+  w9500 pow 1.0: FC wk 0.910 meanK 0.943 (PIc 0.952) | FC/Union 0.970 [0.971] FC/QR+ 1.005 [1.007] FC/PIc 0.988 [0.989] FC/O 1.03 FC/MDCP 0.909 [0.911] MDCP wk 1.000 MDCP/Union 1.066 FC/M1b 0.909 [0.911] M1b/Union 1.066 wkM1b 1.000 -> không/- (1028s, 6.1 ms/điểm)
+  w9501 pow 0.3: FC wk 0.908 meanK 0.960 (PIc 0.971) | FC/Union 0.500 [0.507] FC/QR+ 0.741 [0.748] FC/PIc 0.938 [0.941] FC/O 1.24 FC/MDCP 0.372 [0.377] MDCP wk 1.000 MDCP/Union 1.346 FC/M1b 0.372 [0.377] M1b/Union 1.346 wkM1b 1.000 -> ĐẠT/ĐẠT+ (429s, 3.7 ms/điểm)
+  w9501 pow 1.0: FC wk 0.922 meanK 0.941 (PIc 0.947) | FC/Union 0.970 [0.972] FC/QR+ 1.002 [1.004] FC/PIc 0.992 [0.993] FC/O 1.03 FC/MDCP 0.908 [0.910] MDCP wk 1.000 MDCP/Union 1.068 FC/M1b 0.908 [0.910] M1b/Union 1.068 wkM1b 1.000 -> không/- (965s, 5.5 ms/điểm)
+  w9502 pow 0.3: FC wk 0.912 meanK 0.951 (PIc 0.958) | FC/Union 0.560 [0.568] FC/QR+ 0.886 [0.892] FC/PIc 0.967 [0.969] FC/O 1.24 FC/MDCP 0.361 [0.366] MDCP wk 1.000 MDCP/Union 1.550 FC/M1b 0.361 [0.366] M1b/Union 1.550 wkM1b 1.000 -> ĐẠT/ĐẠT+ (476s, 4.6 ms/điểm)
+  w9502 pow 1.0: FC wk 0.928 meanK 0.946 (PIc 0.973) | FC/Union 0.978 [0.980] FC/QR+ 1.004 [1.006] FC/PIc 0.970 [0.971] FC/O 1.03 FC/MDCP 0.916 [0.918] MDCP wk 1.000 MDCP/Union 1.067 FC/M1b 0.916 [0.918] M1b/Union 1.067 wkM1b 1.000 -> không/- (1099s, 7.3 ms/điểm)
+xong

@@ -1,0 +1,37 @@
+PI-cond bắt đầu 2026-12-16 13:19:41 SHA {'GIAO_THUC_PIcond.md': 'e7e69cc9c76409a0', 'picond.py': 'a68926316fa51fca'}
+ highSchool: đã chuẩn bị 3 cấu hình
+<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+    PIc sẵn sàng (969s)
+    PIc_own sẵn sàng (1942s)
+    PIc_comm sẵn sàng (3328s)
+    PIc_rcomm sẵn sàng (4331s)
+  1-15 pow 0.3: PIc wk 0.901 | /Union 0.888 [0.897] /P_bigX+ 1.011 [1.016] /O 1.25 | comm/PIc 1.027 [1.028] rcomm/PIc 1.010 -> A không (4355s)
+    PIc sẵn sàng (5630s)
+    PIc_own sẵn sàng (7078s)
+    PIc_comm sẵn sàng (8614s)
+    PIc_rcomm sẵn sàng (10019s)
+  1-15 pow 1.0: PIc wk 0.911 | /Union 0.952 [0.960] /P_bigX+ 0.954 [0.963] /O 1.00 | comm/PIc 1.000 [1.003] rcomm/PIc 1.000 -> A không (10059s)
+    PIc sẵn sàng (1344s)
+    PIc_own sẵn sàng (2396s)
+    PIc_comm sẵn sàng (3418s)
+Traceback (most recent call last):
+  File "<repo>/2_huong_conformal_theo_so_nguon/10_PIcond/picond.py", line 203, in <module>
+    R[f"{g}_R{rz}"] = run_cfg(C, rz)
+  File "<repo>/2_huong_conformal_theo_so_nguon/10_PIcond/picond.py", line 145, in run_cfg
+    model = fit_G(Zt, kt.astype(float), dt_, nt)
+  File "<repo>/2_huong_conformal_theo_so_nguon/10_PIcond/picond.py", line 77, in fit_G
+    return HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, random_state=0, monotonic_cst=mc).fit(X, y)
+  File "<venv>/lib/python3.10/site-packages/sklearn/base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "<venv>/lib/python3.10/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 954, in fit
+    grower.grow()
+  File "<venv>/lib/python3.10/site-packages/sklearn/ensemble/_hist_gradient_boosting/grower.py", line 387, in grow
+    self.split_next()
+  File "<venv>/lib/python3.10/site-packages/sklearn/ensemble/_hist_gradient_boosting/grower.py", line 505, in split_next
+    ) = self.splitter.split_indices(node.split_info, node.sample_indices)
+KeyboardInterrupt

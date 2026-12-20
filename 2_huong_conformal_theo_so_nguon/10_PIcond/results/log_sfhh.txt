@@ -1,0 +1,22 @@
+PI-cond bắt đầu 2026-12-16 13:19:45 SHA {'GIAO_THUC_PIcond.md': 'e7e69cc9c76409a0', 'picond.py': 'a68926316fa51fca'}
+ sfhh: đã chuẩn bị 3 cấu hình
+<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+    PIc sẵn sàng (992s)
+    PIc_own sẵn sàng (2125s)
+    PIc_comm sẵn sàng (3487s)
+    PIc_rcomm sẵn sàng (4592s)
+  1-15 pow 0.3: PIc wk 0.912 | /Union 0.849 [0.858] /P_bigX+ 0.958 [0.963] /O 1.23 | comm/PIc 0.998 [1.000] rcomm/PIc 1.002 -> A ĐẠT (4611s)
+    PIc sẵn sàng (5604s)
+    PIc_own sẵn sàng (6894s)
+    PIc_comm sẵn sàng (8320s)
+    PIc_rcomm sẵn sàng (9870s)
+  1-15 pow 1.0: PIc wk 0.935 | /Union 0.973 [0.980] /P_bigX+ 0.978 [0.986] /O 1.02 | comm/PIc 1.003 [1.007] rcomm/PIc 1.006 -> A không (9901s)
+    PIc sẵn sàng (958s)
+    PIc_own sẵn sàng (1921s)
+    PIc_comm sẵn sàng (3299s)
+    PIc_rcomm sẵn sàng (4417s)

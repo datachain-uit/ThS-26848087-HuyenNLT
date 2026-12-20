@@ -1,0 +1,8 @@
+B1 sfhh bắt đầu 2026-12-18 18:43:49 SHA {'GIAO_THUC_DOT2.md': 'd9d63b812f3e0b44', 'picfc_b1.py': '348d166e7676fa6c', 'picfc3.py': 'fc4c12765a14116f', 'fcport.py': 'a7a1faf37e4d5db0'}
+  sfhh R1-15 pow 0.3: g/k 0.920 [0.926] | worst-g: FC_k 0.847 FC_g 0.914 Union_k 0.958 | FC_g/Union_g 0.864 (776s)
+  sfhh R1-15 pow 1.0: g/k 0.968 [0.979] | worst-g: FC_k 0.896 FC_g 0.930 Union_k 0.960 | FC_g/Union_g 0.937 (1486s)
+  sfhh R11-25 pow 0.3: g/k 0.857 [0.863] | worst-g: FC_k 0.877 FC_g 0.916 Union_k 0.956 | FC_g/Union_g 0.793 (847s)
+  sfhh R11-25 pow 1.0: g/k 0.941 [0.952] | worst-g: FC_k 0.891 FC_g 0.917 Union_k 0.973 | FC_g/Union_g 0.944 (1701s)
+  sfhh R21-35 pow 0.3: g/k 0.857 [0.862] | worst-g: FC_k 0.887 FC_g 0.905 Union_k 0.947 | FC_g/Union_g 0.827 (1025s)
+  sfhh R21-35 pow 1.0: g/k 0.942 [0.952] | worst-g: FC_k 0.927 FC_g 0.919 Union_k 0.962 | FC_g/Union_g 0.941 (1984s)
+xong

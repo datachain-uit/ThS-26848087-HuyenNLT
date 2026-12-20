@@ -1,0 +1,8 @@
+B1 highSchool bắt đầu 2026-12-18 18:43:49 SHA {'GIAO_THUC_DOT2.md': 'd9d63b812f3e0b44', 'picfc_b1.py': '348d166e7676fa6c', 'picfc3.py': 'fc4c12765a14116f', 'fcport.py': 'a7a1faf37e4d5db0'}
+  highSchool R1-15 pow 0.3: g/k 0.863 [0.868] | worst-g: FC_k 0.920 FC_g 0.908 Union_k 0.958 | FC_g/Union_g 0.773 (1029s)
+  highSchool R1-15 pow 1.0: g/k 0.978 [0.989] | worst-g: FC_k 0.897 FC_g 0.927 Union_k 0.960 | FC_g/Union_g 0.917 (1763s)
+  highSchool R11-25 pow 0.3: g/k 0.919 [0.924] | worst-g: FC_k 0.885 FC_g 0.906 Union_k 0.951 | FC_g/Union_g 0.829 (988s)
+  highSchool R11-25 pow 1.0: g/k 0.948 [0.957] | worst-g: FC_k 0.929 FC_g 0.918 Union_k 0.955 | FC_g/Union_g 0.955 (1861s)
+  highSchool R21-35 pow 0.3: g/k 0.824 [0.829] | worst-g: FC_k 0.884 FC_g 0.911 Union_k 0.930 | FC_g/Union_g 0.738 (1228s)
+  highSchool R21-35 pow 1.0: g/k 0.967 [0.972] | worst-g: FC_k 0.928 FC_g 0.913 Union_k 0.968 | FC_g/Union_g 0.979 (2297s)
+xong

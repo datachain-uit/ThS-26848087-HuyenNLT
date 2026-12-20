@@ -1,0 +1,23 @@
+PI-cond bắt đầu 2026-12-17 16:21:31 SHA {'GIAO_THUC_PIcond.md': 'e7e69cc9c76409a0', 'picond.py': '905cf3fe6c8d7244'}
+ bkFratB: đã chuẩn bị 3 cấu hình
+    PIc sẵn sàng (140s)
+    PIc_own sẵn sàng (255s)
+    PIc_comm sẵn sàng (422s)
+    PIc_rcomm sẵn sàng (585s)
+  11-25 pow 0.3: PIc wk 0.905 | /Union 0.917 [0.925] /P_bigX+ 1.033 [1.039] /O 1.23 | comm/PIc 0.990 [0.992] rcomm/PIc 0.997 -> A không (626s)
+    PIc sẵn sàng (782s)
+    PIc_own sẵn sàng (909s)
+    PIc_comm sẵn sàng (1069s)
+    PIc_rcomm sẵn sàng (1236s)
+  11-25 pow 1.0: PIc wk 0.927 | /Union 0.983 [0.987] /P_bigX+ 0.979 [0.982] /O 1.01 | comm/PIc 0.996 [0.998] rcomm/PIc 1.005 -> A không (1275s)
+    PIc sẵn sàng (166s)
+    PIc_own sẵn sàng (313s)
+    PIc_comm sẵn sàng (731s)
+    PIc_rcomm sẵn sàng (1279s)
+  21-35 pow 0.3: PIc wk 0.911 | /Union 0.912 [0.919] /P_bigX+ 0.951 [0.957] /O 1.22 | comm/PIc 0.986 [0.988] rcomm/PIc 0.989 -> A không (1343s)
+    PIc sẵn sàng (1642s)
+    PIc_own sẵn sàng (1908s)
+    PIc_comm sẵn sàng (2225s)
+    PIc_rcomm sẵn sàng (2543s)
+  21-35 pow 1.0: PIc wk 0.926 | /Union 0.991 [0.993] /P_bigX+ 0.989 [0.991] /O 1.02 | comm/PIc 0.997 [0.999] rcomm/PIc 1.000 -> A không (2590s)
+xong

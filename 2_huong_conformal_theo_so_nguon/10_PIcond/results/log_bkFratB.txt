@@ -1,0 +1,37 @@
+PI-cond bắt đầu 2026-12-16 13:19:47 SHA {'GIAO_THUC_PIcond.md': 'e7e69cc9c76409a0', 'picond.py': 'a68926316fa51fca'}
+ bkFratB: đã chuẩn bị 3 cấu hình
+<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+    PIc sẵn sàng (1071s)
+    PIc_own sẵn sàng (1896s)
+    PIc_comm sẵn sàng (3260s)
+    PIc_rcomm sẵn sàng (4385s)
+  1-15 pow 0.3: PIc wk 0.906 | /Union 0.881 [0.890] /P_bigX+ 1.063 [1.069] /O 1.24 | comm/PIc 1.010 [1.011] rcomm/PIc 0.992 -> A không (4409s)
+    PIc sẵn sàng (5869s)
+    PIc_own sẵn sàng (7378s)
+    PIc_comm sẵn sàng (8541s)
+    PIc_rcomm sẵn sàng (10005s)
+  1-15 pow 1.0: PIc wk 0.928 | /Union 0.960 [0.966] /P_bigX+ 0.954 [0.961] /O 0.99 | comm/PIc 0.994 [0.997] rcomm/PIc 1.001 -> A không (10029s)
+    PIc sẵn sàng (1300s)
+    PIc_own sẵn sàng (2199s)
+    PIc_comm sẵn sàng (3497s)
+Traceback (most recent call last):
+  File "<repo>/2_huong_conformal_theo_so_nguon/10_PIcond/picond.py", line 203, in <module>
+    R[f"{g}_R{rz}"] = run_cfg(C, rz)
+  File "<repo>/2_huong_conformal_theo_so_nguon/10_PIcond/picond.py", line 145, in run_cfg
+    model = fit_G(Zt, kt.astype(float), dt_, nt)
+  File "<repo>/2_huong_conformal_theo_so_nguon/10_PIcond/picond.py", line 77, in fit_G
+    return HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, random_state=0, monotonic_cst=mc).fit(X, y)
+  File "<venv>/lib/python3.10/site-packages/sklearn/base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "<venv>/lib/python3.10/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 935, in fit
+    grower = TreeGrower(
+  File "<venv>/lib/python3.10/site-packages/sklearn/ensemble/_hist_gradient_boosting/grower.py", line 355, in __init__
+    self._initialize_root()
+  File "<venv>/lib/python3.10/site-packages/sklearn/ensemble/_hist_gradient_boosting/grower.py", line 420, in _initialize_root
+    histograms = self.histogram_builder.compute_histograms_brute(
+KeyboardInterrupt

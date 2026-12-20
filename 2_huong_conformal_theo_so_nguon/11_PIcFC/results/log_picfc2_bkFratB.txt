@@ -1,0 +1,8 @@
+PIc-FC bắt đầu 2026-12-18 01:18:09 SHA {'GIAO_THUC_PIcFC.md': '6f94c82c4d0236f8', 'GIAO_THUC_BOSUNG_MDCP.md': 'a40e20fef8fc463a', 'fcport.py': 'a7a1faf37e4d5db0', 'picfc2.py': 'c7c60fc7741187f7'}
+  1-15 pow 0.3: FC wk 0.915 meanK 0.959 (PIc 0.972) | FC/Union 0.792 [0.801] FC/QR+ 0.956 [0.962] FC/PIc 0.901 [0.903] FC/O 1.12 FC/MDCP 0.755 [0.758] MDCP wk 0.928 MDCP/Union 1.050 -> ĐẠT/ĐẠT+ (302s, 3.7 ms/điểm)
+  1-15 pow 1.0: FC wk 0.941 meanK 0.959 (PIc 0.972) | FC/Union 0.962 [0.968] FC/QR+ 0.957 [0.963] FC/PIc 0.989 [0.993] FC/O 0.99 FC/MDCP 0.957 [0.963] MDCP wk 1.000 MDCP/Union 1.006 -> không/- (599s, 3.6 ms/điểm)
+  11-25 pow 0.3: FC wk 0.913 meanK 0.956 (PIc 0.968) | FC/Union 0.844 [0.851] FC/QR+ 0.950 [0.957] FC/PIc 0.920 [0.923] FC/O 1.13 FC/MDCP 0.581 [0.583] MDCP wk 0.989 MDCP/Union 1.454 -> ĐẠT/ĐẠT+ (356s, 3.9 ms/điểm)
+  11-25 pow 1.0: FC wk 0.924 meanK 0.955 (PIc 0.961) | FC/Union 0.973 [0.977] FC/QR+ 0.968 [0.972] FC/PIc 0.989 [0.992] FC/O 1.00 FC/MDCP 0.968 [0.972] MDCP wk 1.000 MDCP/Union 1.005 -> không/- (697s, 3.8 ms/điểm)
+  21-35 pow 0.3: FC wk 0.910 meanK 0.955 (PIc 0.963) | FC/Union 0.882 [0.889] FC/QR+ 0.920 [0.926] FC/PIc 0.967 [0.970] FC/O 1.18 FC/MDCP 0.766 [0.769] MDCP wk 0.957 MDCP/Union 1.152 -> ĐẠT/ĐẠT+ (370s, 3.8 ms/điểm)
+  21-35 pow 1.0: FC wk 0.916 meanK 0.957 (PIc 0.962) | FC/Union 0.982 [0.985] FC/QR+ 0.980 [0.982] FC/PIc 0.991 [0.993] FC/O 1.01 FC/MDCP 0.980 [0.982] MDCP wk 1.000 MDCP/Union 1.002 -> không/- (754s, 4.3 ms/điểm)
+xong

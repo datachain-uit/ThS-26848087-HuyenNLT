@@ -1,0 +1,48 @@
+H-Bc1 lfr bắt đầu 2026-12-16 01:14:41 SHA giao thức 15c758cc0786bd2f SHA code c59b9670f086fc51
+Matplotlib is building the font cache; this may take a moment.
+<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "<venv>/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+  lfr_mu0.1_0 SI seed 9000 xong 119s
+  lfr_mu0.1_0 SI seed 9001 xong 439s
+  lfr_mu0.1_0 SI seed 9002 xong 455s
+  lfr_mu0.1_0 SI seed 9003 xong 467s
+  lfr_mu0.1_0 SI seed 9004 xong 479s
+  lfr_mu0.1_0 SI seed 9005 xong 490s
+  lfr_mu0.1_0 SI seed 9006 xong 501s
+  lfr_mu0.1_0 SI seed 9007 xong 512s
+  lfr_mu0.1_0 SI seed 9008 xong 523s
+  lfr_mu0.1_0 SI seed 9009 xong 534s
+  lfr_mu0.1_0 IC seed 9000 xong 11s
+  lfr_mu0.1_0 IC seed 9001 xong 22s
+  lfr_mu0.1_0 IC seed 9002 xong 33s
+  lfr_mu0.1_0 IC seed 9003 xong 45s
+  lfr_mu0.1_0 IC seed 9004 xong 59s
+  lfr_mu0.1_0 IC seed 9005 xong 74s
+  lfr_mu0.1_0 IC seed 9006 xong 91s
+  lfr_mu0.1_0 IC seed 9007 xong 107s
+  lfr_mu0.1_0 IC seed 9008 xong 121s
+  lfr_mu0.1_0 IC seed 9009 xong 135s
+  lfr_mu0.3_0 SI seed 9000 xong 14s
+  lfr_mu0.3_0 SI seed 9001 xong 30s
+  lfr_mu0.3_0 SI seed 9002 xong 43s
+  lfr_mu0.3_0 SI seed 9003 xong 61s
+  lfr_mu0.3_0 SI seed 9004 xong 80s
+  lfr_mu0.3_0 SI seed 9005 xong 101s
+  lfr_mu0.3_0 SI seed 9006 xong 124s
+  lfr_mu0.3_0 SI seed 9007 xong 142s
+  lfr_mu0.3_0 SI seed 9008 xong 153s
+  lfr_mu0.3_0 SI seed 9009 xong 164s
+  lfr_mu0.3_0 IC seed 9000 xong 11s
+  lfr_mu0.3_0 IC seed 9001 xong 23s
+  lfr_mu0.3_0 IC seed 9002 xong 34s
+  lfr_mu0.3_0 IC seed 9003 xong 46s
+  lfr_mu0.3_0 IC seed 9004 xong 56s
+  lfr_mu0.3_0 IC seed 9005 xong 67s
+  lfr_mu0.3_0 IC seed 9006 xong 77s
+  lfr_mu0.3_0 IC seed 9007 xong 88s
+  lfr_mu0.3_0 IC seed 9008 xong 99s
+  lfr_mu0.3_0 IC seed 9009 xong 110s
