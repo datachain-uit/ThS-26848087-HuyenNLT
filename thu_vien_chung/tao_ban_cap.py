@@ -1,17 +1,17 @@
 """Tạo bản *_cap.py (QĐ29) từ script gốc: kích thước = min(ngưỡng, |I|), thêm assert 'nguồn ⊂ vùng nhiễm', ghi kết quả ra results_cap/.
-Không sửa script gốc. Chạy: python common/tao_ban_cap.py"""
+Không sửa script gốc. Chạy: python thu_vien_chung/tao_ban_cap.py"""
 import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 H = "2_huong_conformal_theo_so_nguon"
 OLD_SZ_A = "np.where(whole, n, np.where(np.isfinite(M_), M_, 0))"
 OLD_SZ_B = "np.where(whole, n, np.where(np.isfinite(M), M, 0))"
-IMP = 'sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), {up}, "common")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP\n'
+IMP = 'sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), {up}, "thu_vien_chung")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP\n'
 
 
 def make(rel, name, reps, up):
     src = os.path.join(ROOT, rel, name + ".py"); dst = os.path.join(ROOT, rel, name + "_cap.py")
     s = open(src, encoding="utf-8").read()
-    s = '"""[CAP, QĐ29] Bản sao của ' + name + '.py: kích thước = min(ngưỡng, |I|) qua common/dem_kich_thuoc.py, có assert nguồn ⊂ vùng nhiễm; kết quả ở results_cap/. Độ phủ không đổi."""\n' + s
+    s = '"""[CAP, QĐ29] Bản sao của ' + name + '.py: kích thước = min(ngưỡng, |I|) qua thu_vien_chung/dem_kich_thuoc.py, có assert nguồn ⊂ vùng nhiễm; kết quả ở results_cap/. Độ phủ không đổi."""\n' + s
     for old, new in reps:
         c = s.count(old); assert c >= 1, (name, old); s = s.replace(old, new)
     open(dst, "w", encoding="utf-8").write(s); print("tạo", dst)

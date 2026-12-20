@@ -10,7 +10,7 @@
 3. Cauchois, Gupta, Ali & Duchi (JASA 2024) — hiệu chỉnh bền trong quả cầu f-divergence bán kính ρ quanh phân phối điểm:
    dùng mức phân vị điều chỉnh 1 − α_ρ với g_{f,ρ}(1 − α_ρ) = 1 − α (Thm 1/Cor. 2.2 bài gốc); có KL, χ² và TV.
 
-Mọi tập dự đoán đều ở dạng top-m độ sâu; kích thước đếm bằng common/dem_kich_thuoc.py.
+Mọi tập dự đoán đều ở dạng top-m độ sâu; kích thước đếm bằng thu_vien_chung/dem_kich_thuoc.py.
 """
 import numpy as np
 from scipy.optimize import brentq

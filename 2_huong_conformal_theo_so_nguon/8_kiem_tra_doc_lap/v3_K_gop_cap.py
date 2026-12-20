@@ -1,7 +1,7 @@
 """[CAP, QĐ29] Bản sao của v3_K_gop.py: kích thước = min(ngưỡng, |I|) qua common/dem_kich_thuoc.py, có assert nguồn ⊂ vùng nhiễm; kết quả ở results_cap/. Độ phủ không đổi."""
 """V3 — tính lại |K̂| GỘP qua 50 lần lặp cho 18 thiết lập J-K12A (cùng seed), kiểm lại Spearman. Phân tích bổ sung."""
 from common import *
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "common")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "thu_vien_chung")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP
 sys.path.append(os.path.join(B, "2_huong_conformal_theo_so_nguon/3_KSU_bao_dam_theo_k/JK5_so_sanh_MDCP")); sys.path.append(os.path.join(B, "2_huong_conformal_theo_so_nguon/4_gia_cua_bao_dam/JK7_KNCP")); sys.path.append(os.path.join(B, "2_huong_conformal_theo_so_nguon/4_gia_cua_bao_dam/JK8_diem_theo_k"))
 from sklearn.ensemble import RandomForestClassifier, HistGradientBoostingClassifier
 from scipy.stats import spearmanr

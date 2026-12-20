@@ -7,7 +7,7 @@ J-K19, J-K19b dùng jk5.cq (đã là quy ước chuẩn) nên không thuộc ph�
 Chạy: python qd23_m6_tac_dong_phan_vi.py jk4 chuan"""
 import os, sys, math, json, builtins
 os.environ["NO_VENV"] = "1"
-HERE = os.path.dirname(os.path.abspath(__file__)); H2 = os.path.join(os.path.dirname(HERE), "2_huong_conformal_theo_so_nguon")
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", "..")); H2 = os.path.join(ROOT, "2_huong_conformal_theo_so_nguon")
 TN = {"jk1": ("2_chan_doan_phu_theo_k/JK1_phu_theo_k", "jk"), "jk2": ("2_chan_doan_phu_theo_k/JK2_lap_lai", "jk2"),
       "jk3": ("2_chan_doan_phu_theo_k/JK3_do_ben_theo_pow", "jk3"), "jk4": ("3_KSU_bao_dam_theo_k/JK4_KSU", "jk4")}
 tn, bt = sys.argv[1], sys.argv[2]; assert bt in ("tac_gia", "chuan")

@@ -9,7 +9,7 @@ import platform
 import sys
 
 import numpy as np
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "common")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "thu_vien_chung")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP
 import networkx as nx
 import scipy.sparse as sp
 from sklearn.ensemble import RandomForestClassifier, HistGradientBoostingClassifier

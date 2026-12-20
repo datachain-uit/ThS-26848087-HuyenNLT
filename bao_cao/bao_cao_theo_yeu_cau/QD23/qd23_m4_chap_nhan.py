@@ -6,7 +6,7 @@ Chạy: python qd23_m4_chap_nhan.py --graph lfr10k_mu0.1_0 --model IC --target 2
 import argparse, os, sys, time
 import numpy as np, networkx as nx, scipy.sparse as sp
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))  # 20/12: thư mục chuyển vào bao_cao/bao_cao_theo_yeu_cau/QD23
 sys.path.append(os.path.join(ROOT, "1_huong_cong_dong/5_E0_ho_so_cong_dong_da_thang"))
 sys.path.append(os.path.join(ROOT, "2_huong_conformal_theo_so_nguon/1_tap_du_doan_so_nguon/PK2_lech_mo_hinh"))
 import e0, pk2

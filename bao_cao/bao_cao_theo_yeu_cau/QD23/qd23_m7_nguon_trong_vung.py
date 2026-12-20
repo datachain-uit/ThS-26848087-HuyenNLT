@@ -6,7 +6,7 @@
 Chạy (từ thư mục này): python qd23_m7_nguon_trong_vung.py   → ket_qua/m7_nguon_trong_vung.txt"""
 import os, sys, pickle, time
 os.environ.setdefault("NO_VENV", "1")
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 H2 = os.path.join(ROOT, "2_huong_conformal_theo_so_nguon")
 sys.path.insert(0, os.path.join(H2, "6_do_ben", "JK17_18_lech_mo_hinh_thieu_nut"))
 import numpy as np

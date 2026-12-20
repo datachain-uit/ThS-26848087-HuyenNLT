@@ -18,3 +18,7 @@ _tmp_*.py
 1_huong_cong_dong/4_P6F_hieu_chinh_ti_le_nhiem/NHAP_EMAIL_GUI_CO.md
 # Nhật ký làm việc: giữ trên máy, không đưa lên repo
 NHAT_KY_LAM_VIEC.md
+
+# Bản nháp, tài liệu Word đang soạn, ghi chú cá nhân: giữ trên máy
+ban_nhap/
+*.code-workspace

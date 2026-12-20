@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); B = os.path.abspath(os.path.j
 sys.path.append(os.path.join(B, "2_huong_conformal_theo_so_nguon/6_do_ben/JK17_18_lech_mo_hinh_thieu_nut"))
 import datetime as dt, hashlib, pickle, platform, time
 import numpy as np
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "common")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "thu_vien_chung")); from dem_kich_thuoc import kich_thuoc, kiem_tra_tap_mau  # CAP
 from sklearn.ensemble import RandomForestClassifier, HistGradientBoostingClassifier
 import jk17  # tái dùng mô phỏng, load đồ thị, đặc trưng (đã kiểm ở J-K17)
 from jk17 import simulate, load, TooHard, prep, order_full, depth, qneed, cq, wilson_lo, STRUCT, jk

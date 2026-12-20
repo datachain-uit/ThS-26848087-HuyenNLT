@@ -2,7 +2,7 @@
 và phần tính ngưỡng KSU*-mk trong jk19.py). Ghi ra ket_qua/m9_trich_code.md để dán vào báo cáo Word.
 Chạy: python qd23_m9_trich_code.py"""
 import ast, os, re
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); H2 = os.path.join(ROOT, "2_huong_conformal_theo_so_nguon")
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", "..")); H2 = os.path.join(ROOT, "2_huong_conformal_theo_so_nguon")
 P = lambda *a: os.path.join(*a)
 FUN = [  # (tệp, tên hàm, ghi chú)
     (P(H2, "0_tai_lap_Jian2026/cnsd/utils/functions.py"), "cpquantile", "phân vị của tác giả (J-K1..J-K4)"),
