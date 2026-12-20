@@ -1,3 +1,5 @@
+> **THĂM DÒ (QĐ19, QĐ22):** mọi kết quả trong tài liệu này chạy trước khi giảng viên duyệt giao thức E1, là thăm dò, không phải xác nhận. Các số kích thước tập tính theo cách đếm cũ (trước QĐ29) không được trích dẫn.
+
 # Mục lục thí nghiệm và trạng thái (kiểm tra 20/11/2026, 23:10)
 
 **Trạng thái chung:** mọi thí nghiệm đã đăng ký đều đã chạy xong và có báo cáo tự động, **trừ P6-F chính thức** (giao thức chưa khóa, đang chờ GVHD xác nhận nên chưa chạy).
@@ -41,7 +43,7 @@ Tài liệu trong `docs/`: `BAO_CAO_HUONG_DI.md` (báo cáo hướng đi), `DOI_
 | J-K17 | `2_huong_conformal_theo_so_nguon/6_do_ben/JK17_18_lech_mo_hinh_thieu_nut/` | Lệch mô hình lan truyền | Bền tương đối, mất bảo đảm tuyệt đối (P2 trượt 17/32) | `results/JK17_18_REPORT.md` |
 | J-K18 | như trên | Ảnh chụp thiếu nút | Q1 trượt (11/12), Q2 trượt (0/12), Q3 đạt | như trên |
 | J-K19 | `2_huong_conformal_theo_so_nguon/7_KSU_mk_ho_co_che/JK19_JK19b/` | KSU\*-mk trên họ cơ chế | Cần xem lại (V1 trượt sát ngưỡng 0,855; oracle cũng 0,831) | `results/JK19_REPORT.md` |
-| J-K19b | như trên | Chẩn đoán đi sau, khóa trước | Đạt: 36/36, thấp nhất 0,893; nhỏ hơn MD-mk ×1,8–3,3 | `results/JK19b_REPORT.md` |
+| J-K19b | như trên | Chẩn đoán đi sau, khóa trước | Đạt: 36/36, thấp nhất 0,893; nhỏ hơn Union-mk ×1,8–3,3 | `results/JK19b_REPORT.md` |
 
 ## Còn mở
 1. Chưa tính lại độc lập: J-K17/18, J-K19/19b (code mới), J-K7/8/14.

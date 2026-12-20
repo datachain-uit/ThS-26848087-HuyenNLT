@@ -2,7 +2,7 @@
 
 Dữ liệu tác giả, 9 cấu hình × 2 hàm điểm. Kích thước = số nút nhiễm trong tập. Phủ không đổi so với bản gốc.
 
-| cấu hình | điểm | G | O | WCP | MD | KSU* |
+| cấu hình | điểm | G | O | WCP | Union | KSU* |
 |---|---|---|---|---|---|---|
 | highSchool 1-15 | recall | 6.6 (0.19) | 5.0 (0.88) | 5.2 (0.80) | 21.1 (1.00) | 6.3 (0.91) |
 | highSchool 1-15 | prec | 9.5 (0.58) | 8.2 (0.89) | 8.4 (0.84) | 17.7 (0.89) | 10.8 (0.90) |
@@ -32,6 +32,6 @@ Dữ liệu tác giả, 9 cấu hình × 2 hàm điểm. Kích thước = số n
 | bkFratB 21-35 | prec | 20.8 (0.58) | 12.9 (0.88) | 14.8 (0.79) | 29.2 (0.89) | 23.6 (0.91) |
 | bkFratB 21-35 | min | 18.1 (0.63) | 12.9 (0.89) | 14.2 (0.78) | 28.2 (0.90) | 22.3 (0.92) |
 
-Trung bình nhân: KSU*/MD(Union) 0.562; KSU*/WCP 1.424; KSU*/O 1.476; G/O 1.243. Trong ngoặc: phủ theo k thấp nhất.
+Trung bình nhân: KSU*/Union(Union) 0.562; KSU*/WCP 1.424; KSU*/O 1.476; G/O 1.243. Trong ngoặc: phủ theo k thấp nhất.
 
 Phần A (LFR 10k, kiểm định Spearman đăng ký trước) chưa chạy lại: mỗi thiết lập lớn mất hơn 3 phút; 6/18 thiết lập đã có trong results_cap/parts.

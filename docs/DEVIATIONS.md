@@ -49,3 +49,12 @@ Các tệp ghi "không có bản .pyc cũ" chưa được kiểm chứng; sẽ k
 Khi ngưỡng vượt số nút nhiễm, code cũ gán kích thước tập bằng n (số nút của cả đồ thị). Bản `*_cap.py` chặn kích thước bởi số nút nhiễm và chỉ đổi cách đếm kích thước; tập dùng để xét phủ giữ nguyên, nên mọi kết quả về phủ không đổi.
 - Đã tính lại: J-K5 (KSU*/Union 0,52 → 0,60; C1, C2 vẫn 27/27; C3 1,41 → 1,43, vẫn trượt; kết luận vẫn MỘT PHẦN), J-K12 phần B (trung bình nhân KSU*/Union 0,562), TĐ1, TĐ2b.
 - Chưa tính lại: J-K12 phần A (6/18 thiết lập), J-K15, J-K16. Số kích thước của các thí nghiệm này trong báo cáo cũ vẫn theo cách tính cũ.
+## Cập nhật 20/12/2026 (QĐ31, Review 13/12)
+- Đổi tên phương pháp "MD"/"MD-mk" thành "Union"/"Union-mk" trong các báo cáo `.md` (docs/ và các `*_REPORT.md`, `*_CAP.md` của J-K5–J-K19b). **Không sửa** các tệp `*_PLAN.md` (giao thức đã khóa SHA); trong giao thức, "MD" giữ nguyên nghĩa là Union.
+- Sửa dòng kết luận của `JK19b_REPORT.md` (báo cáo sinh tự động): bỏ "J-K19 ĐẠT — đóng góp phương pháp cho bản journal", thay bằng nhãn thăm dò và cảnh báo số kích thước theo cách đếm cũ. SHA của báo cáo thay đổi do sửa sau khi chạy; nội dung số liệu không đổi.
+- Gắn nhãn thăm dò ở đầu `docs/MUC_LUC_THI_NGHIEM.md` và `docs/BAO_CAO_HUONG_DI.md`.
+- Thêm `common/dem_kich_thuoc.py`: hàm đếm kích thước dùng chung có assert "nguồn ⊂ vùng đếm" và hàm phân vị conformal chuẩn.
+- Áp dụng cùng các sửa (Union, nhãn thăm dò) cho `docs/BAO_CAO_HUONG_DI.docx`.
+- 20/12: tạo các bản `*_cap.py` (jk19, jk19b, jk13, jk14, v3_K_gop) bằng `common/tao_ban_cap.py`: kích thước = min(ngưỡng, |I|), assert nguồn ⊂ vùng nhiễm, kết quả ở `results_cap/` hoặc `V3_cap_KET_QUA.txt`. Ở jk13_cap, tiêu chí chọn λ cũng đếm theo cách mới. jk13_cap/jk14_cap phải sửa đường dẫn import (bản gốc trỏ `HERE/..`, chỉ đúng với cấu trúc thư mục cũ trước khi tổ chức lại). Lượt chạy lại dùng RandomForest đa luồng nên không trùng từng chữ số với lượt gốc (J-K19b: O ≥ 0,88 ở 34/36 thay vì 35/36).
+- 20/12: báo cáo trong `results_cap/` do code sinh ra nên vẫn in tên cột "MD-m"/"MD-mk"; đã đổi thành "Union-m"/"Union-mk" sau khi sinh (chỉ đổi chữ).
+- 20/12: đợt 3 PIc-FC (`11_PIcFC/picfc4.py`, giao thức `GIAO_THUC_DOT3_BASELINE.md`): Kandinsky và Ding là bản chuyển thể sang họ top-m (xem giao thức), không phải code gốc của tác giả.

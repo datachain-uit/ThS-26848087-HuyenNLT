@@ -1,3 +1,5 @@
+> **THĂM DÒ (QĐ19, QĐ22):** mọi kết quả trong tài liệu này chạy trước khi giảng viên duyệt giao thức E1, là thăm dò, không phải xác nhận. Các số kích thước tập tính theo cách đếm cũ (trước QĐ29) không được trích dẫn.
+
 # Báo cáo hướng đi: conformal prediction theo số nguồn cho định vị đa nguồn lan truyền
 
 *Lập ngày 20/11/2026. Mã thí nghiệm (J-K…) tra trong `docs/MUC_LUC_THI_NGHIEM.md` của repo luận văn.*
@@ -36,7 +38,7 @@ Cho đồ thị G = (V, E) và một snapshot tập nút nhiễm x sinh từ t�
 | RQ2 | Có thủ tục bảo đảm P(phủ ∣ k) ≥ 1 − α cho mọi k khi k ẩn không? | KSU* hợp lệ, tập nhỏ hơn MDCP | KSU* < 0,88 ở > 5% bộ, hoặc không nhỏ hơn MDCP | C1: KSU* | J-K4–J-K6; J-K12; J-K15; J-K16 | Đạt |
 | RQ3 | Giá của bảo đảm theo k là bao nhiêu và phụ thuộc vào đâu? | Tăng theo độ mơ hồ của k | Spearman ρ không có ý nghĩa | Phân tích | J-K7; J-K8; J-K12–J-K14; J-K16 | Xác nhận |
 | RQ4 | Bảo đảm còn đúng khi mô hình lan truyền hoặc quan sát bị lệch? | Chịu được lệch tham số, không chịu lệch loại mô hình | KSU* không hơn G ở đa số thiết lập lệch (phần còn lại là đánh giá mô tả) | Đánh giá độ bền | J-K17; J-K18 | Đã chạy |
-| RQ5 | Lấy lại bảo đảm theo (cơ chế, k) khi chưa biết cơ chế? | KSU*-mk hợp lệ, nhỏ hơn MDCP trên nhóm | KSU*-mk < 0,88 hoặc không nhỏ hơn MD-mk | C2: KSU*-mk | J-K19; J-K19b | Đạt (sau chẩn đoán) |
+| RQ5 | Lấy lại bảo đảm theo (cơ chế, k) khi chưa biết cơ chế? | KSU*-mk hợp lệ, nhỏ hơn MDCP trên nhóm | KSU*-mk < 0,88 hoặc không nhỏ hơn Union-mk | C2: KSU*-mk | J-K19; J-K19b | Đạt (sau chẩn đoán) |
 
 **Quan hệ giữa các câu hỏi:** RQ1 âm tính thì cả hướng mất nghĩa; RQ1 đã được xác nhận. Guidance yêu cầu phương pháp đề xuất có ít nhất 2 đóng góp: C1 (KSU*) và C2 (KSU*-mk). Mức mới về kỹ thuật của cả hai ở mức thấp–vừa (ghép Mondrian CP và union bound), nên bài dựa thêm vào RQ1, RQ3, RQ4.
 
@@ -53,7 +55,7 @@ Cho đồ thị G = (V, E) và một snapshot tập nút nhiễm x sinh từ t�
 | RQ2 – C1 | KSU* hợp lệ 270/270 bộ (dữ liệu tác giả), 179/180 bộ (mô phỏng); nhỏ hơn MDCP trên dữ liệu tác giả và đồ thị thật | J-K15B, J-K16 |
 | RQ3 | Giá ×1,07–1,98 so với WCP; ρ = 0,89–0,95, p < 0,05 ở 10/10 seed. Bỏ union bound hay dùng điểm theo k không giảm được giá | J-K7, J-K8, J-K12, J-K14, J-K16 |
 | RQ4 | Lệch tham số: chịu được (0,91–0,98). Lệch loại mô hình: mọi phương pháp mất bảo đảm, kể cả oracle (ví dụ SI → IC: 0,23). Ảnh chụp thiếu nút chỉ ở lúc triển khai: mất bảo đảm | J-K17, J-K18 |
-| RQ5 – C2 | J-K19 trượt sát ngưỡng (0,855; oracle cũng chỉ 0,831 ở cùng ô). J-K19b (chẩn đoán, khóa trước): hợp lệ 36/36 bộ, thấp nhất 0,893; nhỏ hơn MD-mk ×1,8–3,3 | J-K19, J-K19b |
+| RQ5 – C2 | J-K19 trượt sát ngưỡng (0,855; oracle cũng chỉ 0,831 ở cùng ô). J-K19b (chẩn đoán, khóa trước): hợp lệ 36/36 bộ, thấp nhất 0,893; nhỏ hơn Union-mk ×1,8–3,3 | J-K19, J-K19b |
 | Kiểm tra độc lập | Các số chính được tính lại bằng code độc lập: khớp | Kiểm tra |
 
 **Hạn chế hiện tại:**
@@ -73,4 +75,4 @@ Cho đồ thị G = (V, E) và một snapshot tập nút nhiễm x sinh từ t�
 
 Em sẽ báo cáo cô kết quả vào ngày 07/12/2026.
 
-*[Tên học viên]*
+*Nguyễn Lê Thanh Huyền*

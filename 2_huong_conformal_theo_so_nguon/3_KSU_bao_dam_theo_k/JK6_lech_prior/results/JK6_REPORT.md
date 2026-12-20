@@ -10,7 +10,7 @@
 
 ## Độ phủ / kích thước theo kịch bản (trung bình 9 cấu hình)
 
-| Điểm | Kịch bản | G | O | WCP | MD | KSU* |
+| Điểm | Kịch bản | G | O | WCP | Union | KSU* |
 |---|---|---|---|---|---|---|
 | recall | S0 | 0.900 / 9.0 | 0.908 / 31.9 | 0.916 / 32.8 | 1.000 / 410.0 | 0.975 / 37.7 |
 | recall | S1 k1-3 | 0.684 / 2.4 | 0.935 / 138.7 | 0.944 / 142.5 | 1.000 / 410.0 | 0.973 / 149.4 |
@@ -38,7 +38,7 @@
 | G | 0.621 | sfhh R0 1-15 recall S1 k1-3 |
 | O | 0.896 | sfhh R0 21-35 recall S2 k11-15 |
 | WCP | 0.851 | bkFratB R0 21-35 prec S1 k1-3 |
-| MD | 0.942 | highSchool R0 21-35 prec S1 k1-3 |
+| Union | 0.942 | highSchool R0 21-35 prec S1 k1-3 |
 | KSU* | 0.936 | highSchool R0 21-35 prec S1 k1-3 |
 
 ## K̂ (gộp 50 lần lặp): phủ lớp thấp nhất / trung bình / số điểm kiểm ít nhất mỗi lớp
@@ -57,7 +57,7 @@
 
 ## Chi tiết độ phủ (S1 / S2 / S3 / S4)
 
-| Đồ thị | R0 | Điểm | G | O | WCP | MD | KSU* |
+| Đồ thị | R0 | Điểm | G | O | WCP | Union | KSU* |
 |---|---|---|---|---|---|---|---|
 | highSchool | 1-15 | recall | 0.64 / 0.99 / 0.76 / 0.98 | 0.94 / 0.91 / 0.92 / 0.90 | 0.95 / 0.90 / 0.92 / 0.91 | 1.00 / 1.00 / 1.00 / 1.00 | 0.96 / 0.96 / 0.96 / 0.96 |
 | highSchool | 1-15 | prec | 0.78 / 0.96 / 0.83 / 0.95 | 0.90 / 0.90 / 0.90 / 0.90 | 0.91 / 0.91 / 0.90 / 0.91 | 0.96 / 1.00 / 0.97 / 1.00 | 0.94 / 0.95 / 0.94 / 0.96 |
