@@ -84,3 +84,8 @@ Khi ngưỡng vượt số nút nhiễm, code cũ gán kích thước tập bằ
 **Issue GraphSL:** hai issue đã soạn (`1_huong_cong_dong/2_baseline_GraphSL/issues/`) nhưng không đăng, nên không có đường dẫn. Nội dung và script tái hiện vẫn ở thư mục này.
 
 **fcport.py:** thêm tùy chọn `la` cho hàm `one` (mặc định tắt) để ghi lại các lá phục vụ kiểm tra lối tắt. SHA a7a1faf37e4d5db0 → f3ea0be0fa73fd1d. Đầu ra khi tắt trùng bản cũ trên 99 bài chạy thử; các kết quả đợt 1–3 dùng bản cũ.
+
+## Cập nhật 23/12/2026 (ba kiểm tra PIc-FC, QĐ32)
+
+- **KT1 của `fcport.py` không đạt** (`11_PIcFC/KIEM_TRA_PIcFC.md`): 10/400 bài nhiều hòa lệch giữa lối tắt và tính trực tiếp; 0/700 bài thường và bài biên lệch. Nguyên nhân: cùng một tổng tính ở float32 theo hai thứ tự cộng khác nhau. KT2 và KT3 đạt. Theo quy tắc đã khóa, chưa đóng băng PIc-FC; bản sửa và quy tắc chọn ở `GIAO_THUC_DOT5_NGUONG.md`.
+- **Kết quả đợt 1–4 không tái lập chính xác giữa hai lần chạy cùng seed.** `predict_proba` của rừng ngẫu nhiên chạy đa luồng lệch cỡ 4·10^−16, làm mô hình F khớp khác đi. Ví dụ PIc-FC/PIc ở bkFratB R1-15, pow 0,3: 0,896 (đợt 3) và 0,866 (đợt 4). CI95 đã báo không gồm phần này. Các script từ đợt 5 gọi một luồng và làm tròn 10 chữ số; hai lần chạy thử trùng nhau.
