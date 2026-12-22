@@ -132,7 +132,7 @@ class FC:
         return e
 
     # ---------------- FC cho một điểm test, một ứng viên k̃ (0..K−1): d̃ lớn nhất được nhận (0 nếu không có)
-    def one(self, Gx, Sx, nIx, kt):
+    def one(self, Gx, Sx, nIx, kt, la=None):   # la: nếu là list, ghi thêm (chỉ số lưới θ̂, lo, hi, d̃ lớn nhất được nhận trong lá); dùng cho kiểm tra
         n1 = self.ng[kt] + 1; r = rneed(n1, self.a); NG = self.NG
         leaves = []
 
@@ -197,7 +197,7 @@ class FC:
         self.nleaf.append(len(leaves))
         best = 0; thr = self.a * (self.ng[kt] + 1)
         for gi, lo, hi in sorted(leaves, key=lambda z: -z[2]):
-            if hi <= best:
+            if la is None and hi <= best:
                 continue
             if self.score == "coord":
                 e = self.escores_coord(kt, gi); NP = self.NG
@@ -219,6 +219,8 @@ class FC:
                 Ds = am(self.CS[:qmax + 1, None] * Ax[None, :] - Sx[None, :]).max()
             if Ds >= lo:
                 best = max(best, int(min(hi, Ds)))
+            if la is not None:
+                la.append((gi, lo, hi, int(min(hi, Ds)) if Ds >= lo else lo - 1))
         return best
 
     def predict(self, Tte, idx, ks=range(K)):
