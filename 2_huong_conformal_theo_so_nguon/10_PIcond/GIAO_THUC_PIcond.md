@@ -25,4 +25,4 @@ Hợp lệ: phủ theo từng k (trung bình 20 lần xoay vòng) ≥ 0,88. Tỉ
 - Báo kèm: PIc/O, PIc/PI_X, PIc_own/PIc, nhóm k quyết định.
 
 ## 5. Hồ sơ
-SHA-256 tệp này ghi trong `results/SHA_GIAO_THUC.txt` trước khi chạy. Không commit/push.
+SHA-256 tệp này ghi trong `results/SHA_GIAO_THUC.txt` trước khi chạy.

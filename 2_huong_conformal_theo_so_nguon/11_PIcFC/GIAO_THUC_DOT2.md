@@ -1,6 +1,6 @@
 # PIc-FC — đợt 2: LFR, MDCP-M1 theo định nghĩa của cô, trục B1 (lập 19/12/2026, trước khi chạy)
 
-**THĂM DÒ** (QĐ19). Mọi tiêu chí khóa trước; 1 luồng (OMP_NUM_THREADS = 1); không commit/push.
+**THĂM DÒ** (QĐ19). Mọi tiêu chí khóa trước; 1 luồng (OMP_NUM_THREADS = 1).
 
 ## (1) PIc-FC trên LFR (kiểm dữ liệu khác)
 - Đồ thị `lfr_mu0.1_0`, `lfr_mu0.3_0` (thư mục `3_D1_D2_uoc_luong_so_nguon/data`) × cơ chế SI, IC → 4 thiết lập. Mỗi thiết lập 3 thế giới độc lập (seed 9500, 9501, 9502), mỗi thế giới 8 000 ảnh chụp, k ∈ 1..15 đều, vùng nhiễm 5% số nút (như J-K10), assert nguồn ⊂ I.

@@ -8,7 +8,7 @@ Phương pháp gốc G (Jian et al., AAAI 2026) và NAPS (KSU\*, α_K = 0,02, α
 ## 2. Dữ liệu (bộ dev cho H-Bc1)
 - 3 đồ thị của tác giả (highSchool, sfhh, bkFratB) × 3 dải R0 (1-15, 11-25, 21-35), SIR, đầu ra SD-STGCN có sẵn (`res.pickle`). 10 seed chia dữ liệu: 9000–9009.
 - LFR n = 1 000, μ ∈ {0,1; 0,3} (đồ thị `lfr_mu0.1_0`, `lfr_mu0.3_0` trong `3_D1_D2_uoc_luong_so_nguon/data`), cơ chế SI và IC, k = 1..15, vùng nhiễm 5% số nút, bộ chấm điểm HGB cấu trúc như J-K10. 10 thế giới mô phỏng: seed 9000–9009, mỗi thế giới 3 000 ảnh chụp.
-- Lưu ý: bản nháp khung v2 (24/11) từng xếp 3 đồ thị của tác giả vào bộ xác nhận. H-Bc1 dùng chúng theo chỉ định Mục 7.3 của cô; nếu cô giữ cách chia đó, phải chọn lại bộ xác nhận cho E1.
+- Lưu ý: H-Bc1 dùng 3 đồ thị của tác giả theo chỉ định Mục 7.3 của cô.
 
 ## 3. Phân hoạch cộng đồng (chỉ dùng đồ thị, không dùng thông tin cascade)
 - Louvain (networkx, seed 0) và Leiden (leidenalg, RBConfiguration, seed 0), γ ∈ {0,5; 1; 2} → 6 phân hoạch mỗi đồ thị.

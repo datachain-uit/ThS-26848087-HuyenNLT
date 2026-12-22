@@ -15,7 +15,7 @@
 - Tập kiểm tra của 10 seed được rút lại từ cùng một kho mẫu (chia cal/test khác nhau), nên n trong bảng là số lượt, không phải số mẫu độc lập; cận Wilson hẹp hơn thực tế.
 - sfhh và bkFratB với γ = 0,5 cho 1 cộng đồng (phân hoạch suy biến); highSchool có 6 cộng đồng nên 3 lớp lệch số nút (ví dụ 214/363/197).
 - Chỉ đo pow = 0,3, hàm điểm recall; chỉ G và NAPS.
-- Dữ liệu tác giả dùng ở đây từng được xếp vào bộ xác nhận trong bản nháp khung v2 (24/11) — cần cô xác nhận cách chia dev/xác nhận cho E1.
+- Dữ liệu tác giả dùng ở đây là dữ liệu dev; bộ xác nhận của E1 dùng dữ liệu mới (QĐ34).
 
 ## 4. Lưu ý cho B-b
 - Thăm dò trục A (14/12) cho thấy đổi thứ tự nút gần như không làm nhỏ tập hợp lệ, kể cả khi dùng k thật. Vì vậy giá trị của B-b nên được đo ở **tính gọn/cấu trúc** của tập (số cộng đồng chạm tới, độ liên thông, khả năng diễn giải) chứ không chỉ kích thước; cần khai báo metric này trong thiết kế v2.

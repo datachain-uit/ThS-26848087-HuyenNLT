@@ -1,6 +1,6 @@
 # PIc-FC — plug-in có điều kiện + hiệu chỉnh full-conformal K chiều chính xác theo k ẩn (lập 17/12/2026)
 
-**Trạng thái: THĂM DÒ, không phải xác nhận** (QĐ19). Ứng viên phương pháp mới cho trục A (QĐ28). Nối tiếp `10_PIcond` (hình dạng PI-cond) và thăm dò trên mô phỏng (FC-KEQ: hợp lệ hữu hạn mẫu chính xác, nhỏ hơn PI 6–11% ở pow 0,3).
+**Trạng thái: THĂM DÒ, không phải xác nhận** (QĐ19). Ứng viên phương pháp mới cho trục A (QĐ28). Nối tiếp `10_PIcond` (hình dạng PI-cond).
 
 ## 1. Dữ liệu và chia
 Giống hệt `10_PIcond/GIAO_THUC_PIcond.md` mục 1: 9 cấu hình tác giả × pow ∈ {0,3; 1,0} = 18 ô; ktr 1 400 (seed 20261118), X 1 800 (seed 9100), X+ = X ∪ 2 dải R0 còn lại cùng đồ thị; pool, 20 lần xoay vòng cal/test (seed 9200 + r). Kích thước = min(m, |I|), assert nguồn ⊂ I.
@@ -18,4 +18,4 @@ Hợp lệ: phủ theo từng k (trung bình 20 lần xoay vòng) ≥ 0,88. Tỉ
 - Báo kèm: PIc-FC/PIc (giá trị của bước FC), PIc-FC/O, thời gian/điểm.
 
 ## 4. Hồ sơ
-SHA-256 tệp này trong `results/SHA_GIAO_THUC.txt` trước khi chạy. Không commit/push.
+SHA-256 tệp này trong `results/SHA_GIAO_THUC.txt` trước khi chạy.

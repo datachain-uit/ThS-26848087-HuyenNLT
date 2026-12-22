@@ -59,3 +59,28 @@ Khi ngưỡng vượt số nút nhiễm, code cũ gán kích thước tập bằ
 - 20/12: báo cáo trong `results_cap/` do code sinh ra nên vẫn in tên cột "MD-m"/"MD-mk"; đã đổi thành "Union-m"/"Union-mk" sau khi sinh (chỉ đổi chữ).
 - 20/12: đợt 3 PIc-FC (`11_PIcFC/picfc4.py`, giao thức `GIAO_THUC_DOT3_BASELINE.md`): Kandinsky và Ding là bản chuyển thể sang họ top-m (xem giao thức), không phải code gốc của tác giả.
 - 20/12: đổi tên thư mục dùng chung `common/` → `thu_vien_chung/`, `qd23_bao_cao/` → `bao_cao/bao_cao_theo_yeu_cau/QD23/` (git mv, giữ lịch sử); sửa đường dẫn tương ứng: dòng sys.path trong các bản `*_cap.py` và `tao_ban_cap.py`, dòng ROOT trong `qd23_m4_chap_nhan.py`, `qd23_m6`, `qd23_m7`, `qd23_m9` (chạy lại m9 cho kết quả trùng). Không đổi tên thư mục thí nghiệm nào.
+
+## Cập nhật 21/12/2026 (QĐ35, QĐ36, Review 20/12)
+
+**Sửa chữ trong giao thức và ghi chú đã chạy.** Không đổi câu hỏi, dữ liệu, phương pháp hay tiêu chí. SHA trong `results/SHA_GIAO_THUC.txt` và trong nhật ký là SHA cũ, giữ nguyên; bản cũ xem ở commit 6f68eb4.
+
+| Tệp | SHA cũ | SHA mới | Nội dung sửa |
+|---|---|---|---|
+| `2_huong_conformal_theo_so_nguon/10_PIcond/GIAO_THUC_PIcond.md` | e7e69cc9c76409a0 | 1c1a5125a10f819c | bỏ câu "Không commit/push" |
+| `2_huong_conformal_theo_so_nguon/11_PIcFC/GIAO_THUC_PIcFC.md` | 6f94c82c4d0236f8 | 127e43dbc41137a1 | bỏ câu "Không commit/push"; rút câu dẫn thăm dò FC-KEQ trên mô phỏng |
+| `2_huong_conformal_theo_so_nguon/11_PIcFC/GIAO_THUC_DOT2.md` | d9d63b812f3e0b44 | 55d375184c8188ed | bỏ câu "không commit/push" |
+| `1_huong_cong_dong/7_HBc1_tham_do/GIAO_THUC_HBc1.md` | 15c758cc0786bd2f | 0ee36654b0bb5dd8 | rút câu dẫn bản nháp khung v2 (24/11) |
+| `1_huong_cong_dong/7_HBc1_tham_do/GHI_CHU_DOC_KET_QUA.md` | c30f7aa41f58b53c | 00f9539c4f9488ef | rút câu dẫn bản nháp khung v2 (24/11), thay bằng QĐ34 |
+
+**Các câu rút lại vì không có giao thức, code, kết quả trên repo:**
+- "A1, A2 không cho lợi ích và cơ chế của chúng đã có trong tài liệu" (báo cáo tuần 20/12 và email 20/12). Tình trạng đúng: chưa có bằng chứng kiểm tra được về A1, A2. Nếu cần kết luận, phải chạy lại với giao thức push trước. Báo cáo tuần đã nộp giữ nguyên, không sửa.
+- "Thăm dò trên mô phỏng FC-KEQ: hợp lệ hữu hạn mẫu chính xác, nhỏ hơn PI 6–11%" (`GIAO_THUC_PIcFC.md`).
+- Các câu dẫn "bản nháp khung v2 (24/11)" (hai tệp H-Bc1 ở bảng trên).
+
+**Viết lại câu tóm tắt lợi thế của PIc-FC (QĐ35).** Câu "nhỏ hơn NAPS và MDCP-M1 ở 9/9 ô" thay bằng: "Trên dữ liệu dev của tác giả, ở pow = 0,3, tập của PIc-FC nhỏ hơn PIc 1–12% và nhỏ hơn QR 4–15% (9 ô, thăm dò); NAPS trùng với Union ở các ô này. Ở pow = 1,0 không tuyên bố lợi ích." Nguồn: `11_PIcFC/KET_LUAN_DOT3.md`.
+
+**Đợt 3:** nhãn "ĐẠT" trong `log_dot3_*.txt` theo tiêu chí đợt 1. Theo tiêu chí khóa của đợt 3: 0/18 ô đạt, kết luận "không" (`11_PIcFC/KET_LUAN_DOT3.md`).
+
+**Issue GraphSL:** hai issue đã soạn (`1_huong_cong_dong/2_baseline_GraphSL/issues/`) nhưng không đăng, nên không có đường dẫn. Nội dung và script tái hiện vẫn ở thư mục này.
+
+**fcport.py:** thêm tùy chọn `la` cho hàm `one` (mặc định tắt) để ghi lại các lá phục vụ kiểm tra lối tắt. SHA a7a1faf37e4d5db0 → f3ea0be0fa73fd1d. Đầu ra khi tắt trùng bản cũ trên 99 bài chạy thử; các kết quả đợt 1–3 dùng bản cũ.
