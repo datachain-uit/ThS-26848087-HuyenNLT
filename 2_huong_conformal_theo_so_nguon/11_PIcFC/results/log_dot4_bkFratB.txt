@@ -1,0 +1,9 @@
+# bắt đầu 2026-12-22 18:19:17 UTC: python picfc5.py --graph=bkFratB
+PIc-FC bắt đầu 2026-12-22 18:19:19 SHA {'GIAO_THUC_DOT4_MDCP_TICH_LUY.md': 'ad2b5776aac00f7b', 'fcport.py': 'f3ea0be0fa73fd1d', 'picfc5.py': 'ccd335c915f76aba'}
+  1-15 pow 0.3: FC wk 0.911 | FC/PIc 0.866 [0.869] FC/QR 0.958 [0.963] FC/Union 0.794 [0.802] FC/TL 0.383 [0.386] (wk 1.000) FC/TLmu 0.388 [0.391] (wk 0.903) FC/O 1.12 | tốt nhất P_bigX+ | H2 True H3 False (315s)
+  1-15 pow 0.5: FC wk 0.909 | FC/PIc 0.985 [0.987] FC/QR 1.009 [1.012] FC/Union 0.767 [0.773] FC/TL 0.579 [0.581] (wk 1.000) FC/TLmu 0.591 [0.593] (wk 0.897) FC/O 1.00 | tốt nhất P_bigX+ | H2 True H3 False (718s)
+  11-25 pow 0.3: FC wk 0.913 | FC/PIc 0.920 [0.923] FC/QR 0.950 [0.957] FC/Union 0.844 [0.851] FC/TL 0.381 [0.384] (wk 1.000) FC/TLmu 0.395 [0.399] (wk 0.912) FC/O 1.13 | tốt nhất P_bigX+ | H2 True H3 False (309s)
+  11-25 pow 0.5: FC wk 0.909 | FC/PIc 0.910 [0.913] FC/QR 0.995 [0.999] FC/Union 0.827 [0.833] FC/TL 0.579 [0.581] (wk 1.000) FC/TLmu 0.597 [0.600] (wk 0.908) FC/O 1.02 | tốt nhất P_bigX+ | H2 True H3 False (661s)
+  21-35 pow 0.3: FC wk 0.909 | FC/PIc 0.967 [0.969] FC/QR 0.920 [0.926] FC/Union 0.882 [0.889] FC/TL 0.444 [0.447] (wk 0.967) FC/TLmu 0.451 [0.455] (wk 0.896) FC/O 1.18 | tốt nhất P_bigX+ | H2 True H3 True (386s)
+  21-35 pow 0.5: FC wk 0.916 | FC/PIc 0.980 [0.982] FC/QR 0.992 [0.996] FC/Union 0.858 [0.863] FC/TL 0.638 [0.640] (wk 0.968) FC/TLmu 0.649 [0.652] (wk 0.896) FC/O 1.06 | tốt nhất P_bigX+ | H2 True H3 False (859s)
+xong
