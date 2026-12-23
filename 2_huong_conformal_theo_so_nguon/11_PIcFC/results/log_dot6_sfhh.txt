@@ -1,0 +1,13 @@
+# bắt đầu 2026-12-23 03:05:01 UTC, commit 27597d0: python picfc7.py --graph=sfhh
+PIc-FC bắt đầu 2026-12-23 03:05:03 SHA {'GIAO_THUC_DOT6_CO_HIEU_CHINH.md': 'ee63d363758ecc10', 'fcport2.py': '64bc3c06425334c6', 'picfc7.py': 'dd3de7455df7cf8d'}
+  1-15 pow 0.3 (n_k toàn bộ 160): n_k=20: FC2/PIc 0.896 [0.904] FC2/QR 0.939 wk 0.943 | n_k=40: FC2/PIc 0.861 [0.868] FC2/QR 0.894 wk 0.912 | n_k=80: FC2/PIc 0.864 [0.869] FC2/QR 0.873 wk 0.907 | n_k=hết: FC2/PIc 0.914 [0.919] FC2/QR 0.879 wk 0.902 (433s)
+  1-15 pow 0.5 (n_k toàn bộ 160): n_k=20: FC2/PIc 0.935 [0.939] FC2/QR 0.994 wk 0.940 | n_k=40: FC2/PIc 0.903 [0.908] FC2/QR 0.967 wk 0.927 | n_k=80: FC2/PIc 0.899 [0.903] FC2/QR 0.957 wk 0.912 | n_k=hết: FC2/PIc 0.898 [0.902] FC2/QR 0.933 wk 0.900 (943s)
+  11-25 pow 0.3 (n_k toàn bộ 160): n_k=20: FC2/PIc 0.911 [0.919] FC2/QR 0.861 wk 0.932 | n_k=40: FC2/PIc 0.933 [0.938] FC2/QR 0.915 wk 0.927 | n_k=80: FC2/PIc 0.916 [0.921] FC2/QR 0.878 wk 0.910 | n_k=hết: FC2/PIc 0.926 [0.931] FC2/QR 0.922 wk 0.895 (576s)
+  11-25 pow 0.5 (n_k toàn bộ 160): n_k=20: FC2/PIc 0.913 [0.919] FC2/QR 0.951 wk 0.930 | n_k=40: FC2/PIc 0.915 [0.920] FC2/QR 0.994 wk 0.920 | n_k=80: FC2/PIc 0.893 [0.898] FC2/QR 0.965 wk 0.917 | n_k=hết: FC2/PIc 0.925 [0.930] FC2/QR 0.984 wk 0.922 (1188s)
+Traceback (most recent call last):
+  File "/mnt/user-data/folders/Coding_KLTN/2_huong_conformal_theo_so_nguon/11_PIcFC/picfc7.py", line 131, in <module>
+# bắt đầu 2026-12-23 03:52:10 UTC, commit 27597d0: python picfc7.py --graph=sfhh
+PIc-FC bắt đầu 2026-12-23 03:52:12 SHA {'GIAO_THUC_DOT6_CO_HIEU_CHINH.md': 'ee63d363758ecc10', 'fcport2.py': '64bc3c06425334c6', 'picfc7.py': 'dd3de7455df7cf8d'}
+  21-35 pow 0.3 (n_k toàn bộ 160): n_k=20: FC2/PIc 0.888 [0.894] FC2/QR 0.869 wk 0.930 | n_k=40: FC2/PIc 0.964 [0.970] FC2/QR 0.840 wk 0.915 | n_k=80: FC2/PIc 0.913 [0.917] FC2/QR 0.847 wk 0.907 | n_k=hết: FC2/PIc 0.947 [0.951] FC2/QR 0.913 wk 0.885 (561s)
+  21-35 pow 0.5 (n_k toàn bộ 160): n_k=20: FC2/PIc 0.929 [0.934] FC2/QR 0.915 wk 0.920 | n_k=40: FC2/PIc 0.917 [0.921] FC2/QR 0.904 wk 0.912 | n_k=80: FC2/PIc 0.916 [0.920] FC2/QR 0.968 wk 0.915 | n_k=hết: FC2/PIc 0.876 [0.880] FC2/QR 0.965 wk 0.907 (1167s)
+xong
