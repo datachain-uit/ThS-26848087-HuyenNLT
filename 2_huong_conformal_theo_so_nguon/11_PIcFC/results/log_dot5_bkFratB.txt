@@ -1,0 +1,9 @@
+# bắt đầu 2026-12-23 01:16:36 UTC, commit 27597d0: python picfc6.py --graph=bkFratB
+PIc-FC bắt đầu 2026-12-23 01:16:38 SHA {'GIAO_THUC_DOT5_NGUONG.md': '7b77b0cfc29e1ca2', 'fcport.py': 'f3ea0be0fa73fd1d', 'fcport2.py': '64bc3c06425334c6', 'picfc6.py': '95a17aa66dc75994'}
+  1-15 pow 0.3: FC2 wk 0.909 (FC 0.915) | FC2/FC 0.981 [0.982] FC2/PIc 0.884 [0.886] (FC/PIc 0.901 [0.903]) FC2/QR 0.938 [0.943] khác do làm tròn 0/48060 FC2/TL 0.375 [0.378] FC2/Union 0.777 [0.785] | tốt nhất P_bigX+ (768s)
+  1-15 pow 0.5: FC2 wk 0.904 (FC 0.913) | FC2/FC 0.986 [0.987] FC2/PIc 0.962 [0.964] (FC/PIc 0.975 [0.977]) FC2/QR 0.993 [0.996] khác do làm tròn 0/48060 FC2/TL 0.570 [0.572] FC2/Union 0.754 [0.761] | tốt nhất P_bigX+ (1796s)
+  11-25 pow 0.3: FC2 wk 0.908 (FC 0.913) | FC2/FC 0.975 [0.976] FC2/PIc 0.898 [0.900] (FC/PIc 0.920 [0.923]) FC2/QR 0.927 [0.933] khác do làm tròn 1/48080 FC2/TL 0.372 [0.375] FC2/Union 0.823 [0.830] | tốt nhất P_bigX+ (779s)
+  11-25 pow 0.5: FC2 wk 0.904 (FC 0.909) | FC2/FC 0.997 [0.997] FC2/PIc 0.909 [0.912] (FC/PIc 0.912 [0.915]) FC2/QR 0.993 [0.997] khác do làm tròn 0/48080 FC2/TL 0.577 [0.580] FC2/Union 0.826 [0.831] | tốt nhất P_bigX+ (1829s)
+  21-35 pow 0.3: FC2 wk 0.905 (FC 0.910) | FC2/FC 0.981 [0.982] FC2/PIc 0.949 [0.951] (FC/PIc 0.967 [0.970]) FC2/QR 0.902 [0.909] khác do làm tròn 1/48080 FC2/TL 0.435 [0.439] FC2/Union 0.865 [0.872] | tốt nhất P_bigX+ (801s)
+  21-35 pow 0.5: FC2 wk 0.907 (FC 0.914) | FC2/FC 0.986 [0.987] FC2/PIc 0.960 [0.962] (FC/PIc 0.974 [0.976]) FC2/QR 0.970 [0.973] khác do làm tròn 0/48080 FC2/TL 0.623 [0.625] FC2/Union 0.839 [0.843] | tốt nhất P_bigX+ (1926s)
+xong

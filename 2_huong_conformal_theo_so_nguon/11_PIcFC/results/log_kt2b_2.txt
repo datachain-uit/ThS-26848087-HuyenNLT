@@ -1,0 +1,18 @@
+# bắt đầu 2026-12-23 01:02:10 UTC, commit 27597d0: python kiem_tra_picfc2.py --kt=2
+KT2: còn 100 mục
+  20/100 (2s)
+  40/100 (5s)
+  60/100 (8s)
+  80/100 (13s)
+  100/100 (18s)
+xong phần này
+  hoán vị 0: trùng (224s)
+  hoán vị 1: trùng (230s)
+  hoán vị 2: trùng (235s)
+  hoán vị 3: trùng (243s)
+  hoán vị 4: trùng (249s)
+  hoán vị 5: trùng (256s)
+  hoán vị 6: trùng (261s)
+  hoán vị 7: trùng (266s)
+  hoán vị 8: trùng (272s)
+  hoán vị 9: trùng (277s)
