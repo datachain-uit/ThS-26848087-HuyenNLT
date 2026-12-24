@@ -1,0 +1,14 @@
+còn 12 cấu hình, SHA {'GIAO_THUC_DOT7_MO_PHONG.md': '124c9a1aef5a831c', 'fcport2.py': '64bc3c06425334c6', 'dot7_mo_phong.py': 'f362a08e72e5c830'}
+  (5, 20, 1.5, 'sai'): FC2/PIc 0.986 FC2/TACH 0.910 FC2/TACH_X 0.982 PIc/LT 1.318 FC2/LT 1.300 wk 0.955 nhóm hd 4.5 4 ms (53s)
+  (5, 40, 0.5, 'sai'): FC2/PIc 0.924 FC2/TACH 0.861 FC2/TACH_X 0.914 PIc/LT 1.265 FC2/LT 1.169 wk 0.911 nhóm hd 2.8 2 ms (85s)
+  (5, 40, 4.0, 'sai'): FC2/PIc 1.005 FC2/TACH 0.934 FC2/TACH_X 1.006 PIc/LT 1.197 FC2/LT 1.203 wk 0.950 nhóm hd 4.9 1 ms (106s)
+  (5, 80, 1.5, 'sai'): FC2/PIc 0.984 FC2/TACH 0.933 FC2/TACH_X 0.979 PIc/LT 1.183 FC2/LT 1.165 wk 0.933 nhóm hd 4.5 2 ms (135s)
+  (5, 160, 0.5, 'sai'): FC2/PIc 0.942 FC2/TACH 0.904 FC2/TACH_X 0.929 PIc/LT 1.186 FC2/LT 1.117 wk 0.905 nhóm hd 2.8 2 ms (162s)
+  (5, 160, 4.0, 'sai'): FC2/PIc 1.028 FC2/TACH 0.993 FC2/TACH_X 1.029 PIc/LT 1.087 FC2/LT 1.117 wk 0.929 nhóm hd 4.9 1 ms (176s)
+  (15, 20, 1.5, 'sai'): FC2/PIc 0.949 FC2/TACH 0.895 FC2/TACH_X 0.941 PIc/LT 1.423 FC2/LT 1.350 wk 0.953 nhóm hd 9.4 29 ms (558s)
+  (15, 40, 0.5, 'sai'): FC2/PIc 0.865 FC2/TACH 0.796 FC2/TACH_X 0.854 PIc/LT 1.343 FC2/LT 1.161 wk 0.914 nhóm hd 4.8 14 ms (756s)
+  (15, 40, 4.0, 'sai'): FC2/PIc 0.976 FC2/TACH 0.918 FC2/TACH_X 0.982 PIc/LT 1.330 FC2/LT 1.298 wk 0.944 nhóm hd 13.5 25 ms (1093s)
+  (15, 80, 1.5, 'sai'): FC2/PIc 0.950 FC2/TACH 0.878 FC2/TACH_X 0.935 PIc/LT 1.259 FC2/LT 1.196 wk 0.932 nhóm hd 9.4 18 ms (1339s)
+  (15, 160, 0.5, 'sai'): FC2/PIc 0.903 FC2/TACH 0.829 FC2/TACH_X 0.879 PIc/LT 1.220 FC2/LT 1.101 wk 0.896 nhóm hd 4.8 10 ms (1499s)
+  (15, 160, 4.0, 'sai'): FC2/PIc 0.971 FC2/TACH 0.926 FC2/TACH_X 0.979 PIc/LT 1.189 FC2/LT 1.154 wk 0.916 nhóm hd 13.5 20 ms (1777s)
+xong
