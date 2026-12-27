@@ -1,0 +1,14 @@
+Đợt 11 bắt đầu 2026-12-27 10:01:03 SHA {'fcport2.py': '64bc3c06425334c6', 'picfc6.py': '95a17aa66dc75994', 'picfc8.py': 'e10956fd76d2483d', 'picond.py': '905cf3fe6c8d7244', 'pix.py': '100ad1e1f5de019c', 'picfc9.py': 'ce146dcc0c038896', 'picfc11.py': '70bea87177299eae'} giao thức 87a5d481688cbbb7
+.../site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File ".../site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+  1-15 pow 0.3: FC2m/FC2 0.997 [0.985;1.009] FC2m/QR_GB 0.965 [0.908;1.024] FC2m/PIc_min 0.891 [0.757;1.033] FCm[QR_GB]/QR_GB 1.021 [0.957;1.087] | phủ k xấu nhất PIc_FC2m 0.908 FCm[QR_GB] 0.908 | lệch đợt 8: 0.0e+00 | giây {'PIc_FC2m': 522, 'FCm[QR_GB]': 891} (cộng dồn 1415s)
+  1-15 pow 0.5: FC2m/FC2 0.995 [0.989;1.002] FC2m/QR_GB 0.992 [0.958;1.027] FC2m/PIc_min 0.963 [0.896;1.033] FCm[QR_GB]/QR_GB 1.020 [0.982;1.059] | phủ k xấu nhất PIc_FC2m 0.903 FCm[QR_GB] 0.902 | lệch đợt 8: 0.0e+00 | giây {'PIc_FC2m': 517, 'FCm[QR_GB]': 366} (cộng dồn 2298s)
+  11-25 pow 0.3: FC2m/FC2 0.993 [0.979;1.006] FC2m/QR_GB 0.985 [0.933;1.038] FC2m/PIc_min 0.903 [0.806;1.002] FCm[QR_GB]/QR_GB 0.992 [0.932;1.054] | phủ k xấu nhất PIc_FC2m 0.906 FCm[QR_GB] 0.907 | lệch đợt 8: 0.0e+00 | giây {'PIc_FC2m': 232, 'FCm[QR_GB]': 188} (cộng dồn 421s)
+  11-25 pow 0.5: FC2m/FC2 0.996 [0.988;1.004] FC2m/QR_GB 0.980 [0.940;1.022] FC2m/PIc_min 0.909 [0.836;0.984] FCm[QR_GB]/QR_GB 0.991 [0.947;1.036] | phủ k xấu nhất PIc_FC2m 0.903 FCm[QR_GB] 0.907 | lệch đợt 8: 0.0e+00 | giây {'PIc_FC2m': 404, 'FCm[QR_GB]': 248} (cộng dồn 1073s)
+  21-35 pow 0.3: FC2m/FC2 0.995 [0.987;1.003] FC2m/QR_GB 0.954 [0.896;1.013] FC2m/PIc_min 0.953 [0.888;1.019] FCm[QR_GB]/QR_GB 0.948 [0.900;0.996] | phủ k xấu nhất PIc_FC2m 0.903 FCm[QR_GB] 0.906 | lệch đợt 8: 0.0e+00 | giây {'PIc_FC2m': 257, 'FCm[QR_GB]': 221} (cộng dồn 479s)
+  21-35 pow 0.5: FC2m/FC2 0.996 [0.992;1.001] FC2m/QR_GB 0.999 [0.953;1.047] FC2m/PIc_min 0.962 [0.921;1.003] FCm[QR_GB]/QR_GB 0.985 [0.944;1.026] | phủ k xấu nhất PIc_FC2m 0.906 FCm[QR_GB] 0.903 | lệch đợt 8: 0.0e+00 | giây {'PIc_FC2m': 433, 'FCm[QR_GB]': 434} (cộng dồn 1345s)
+xong
