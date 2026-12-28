@@ -1,0 +1,8 @@
+Chạy lại thu_GPU_Colab_27_12.py (SHA 1b151f55bd0fc9ec) trên Kaggle tối 28/12/2026: GPU Tesla T4 (driver 580.178.04, dùng 1 trong 2 GPU), 4 lõi CPU. Dữ liệu thử, không phải kết quả. Số chép từ phần in ra trên màn hình notebook.
+
+{"graph": "sfhh", "vong": 1, "so_mau_sinh": 4500, "sha256_du_lieu": "566e28417ebcc0d79fcd7767351e6a60f4e2a33a975c30a8f8466199749a2306", "giay": 50.0, "giay_moi_buoc": 0.1349, "gio_moi_mo_hinh": 0.7, "best_val": ["0.565"], "chat_luong": {"so_mau": 170, "trung_top_k": 0.4626, "sai_so_chuan": 0.02}, "moi_truong": "3.12.3 2.18.1 1.26.4 ['/physical_device:GPU:0']"}
+{"graph": "highSchool", "vong": 1, "so_mau_sinh": 4500, "sha256_du_lieu": "5827eb82984679ce095b504b7a37adf2233ec5d1467f95f540994c01863bdf88", "giay": 80.0, "giay_moi_buoc": 0.2487, "gio_moi_mo_hinh": 0.86, "best_val": ["0.579"], "chat_luong": {"so_mau": 170, "trung_top_k": 0.5009, "sai_so_chuan": 0.0213}, "moi_truong": "3.12.3 2.18.1 1.26.4 ['/physical_device:GPU:0']"}
+{"graph": "bkFratB", "vong": 15, "so_mau_sinh": 21200, "sha256_du_lieu": "39274360183b7d80bdcc9d49e5ee23159ae46650481291945056addc00811c71", "giay": 680.0, "giay_moi_buoc": 0.0351, "gio_moi_mo_hinh": 0.18, "best_val": ["0.684"], "chat_luong": {"so_mau": 800, "trung_top_k": 0.6428, "sai_so_chuan": 0.008}, "moi_truong": "3.12.3 2.18.1 1.26.4 ['/physical_device:GPU:0']"}
+Dữ liệu bkFratB trùng máy cá nhân: True
+
+So với Colab T4 (KET_QUA_GPU_COLAB_27_12.txt): dữ liệu trùng SHA-256 ở cả ba đồ thị. Trúng top-k sau 1 vòng trùng tới bốn chữ số ở sfhh và highSchool. bkFratB sau 15 vòng: 0,6428 so với 0,6473, chênh 0,0045, nhỏ hơn sai số chuẩn 0,0080. Huấn luyện đủ vòng trên GPU không trùng từng bit.

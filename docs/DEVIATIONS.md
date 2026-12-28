@@ -97,3 +97,10 @@ Khi ngưỡng vượt số nút nhiễm, code cũ gán kích thước tập bằ
   - Lần chạy thử SD-STGCN 119 phút dùng Python 3.10 (theo log), không phải 3.12 như đã ghi.
   - Rút ước tính "khoảng 12–16 CPU-giờ" cho khối LFR. Số đo được: mô phỏng 0,16 CPU-giờ; gồm cả đặc trưng và khớp bộ chấm điểm khoảng 5 CPU-giờ.
 - **Bộ Digg dựng từ bản sao trong repo topolstm chỉ dùng để kiểm quy trình dựng.** Kết quả ở E1 phải dùng bản gốc (QĐ39).
+
+## Cập nhật 28/12/2026 (huấn luyện lại SD-STGCN)
+
+- **Đổi nơi chạy của 4 trong 9 mô hình.** `12_E1_xac_nhan/GIAO_THUC_SINH_DU_LIEU.md` (Mục 4) ghi cả 9 mô hình chạy trên Colab T4. Năm mô hình đã xong trên Colab bản miễn phí: bkFratB (ba dải R0), sfhh R0 1–15 và 11–25. Khoảng 14:00 ngày 28/12 tài khoản hết hạn mức GPU. Bốn mô hình còn lại (sfhh R0 21–35, highSchool ba dải R0) chạy trên Kaggle, cũng GPU T4, bằng `12_E1_xac_nhan/huan_luyen_tren_Kaggle.py`. Script này gọi đúng `huan_luyen_tren_Colab.py` đã khóa (SHA bdac0fa5c2c31a9a), không đổi seed, dữ liệu, siêu tham số.
+- **Điều kiện dùng Kaggle (Mục 7.3, Review 27/12).** Phiên bản trùng Colab: Python 3.12.3, TensorFlow 2.18.1, NumPy 1.26.4. Chạy lại `thu_GPU_Colab_27_12.py` trên Kaggle bằng dữ liệu thử: SHA-256 dữ liệu của ba đồ thị trùng Colab; trúng top-k sau một vòng trùng tới bốn chữ số ở sfhh (0,4626) và highSchool (0,5009). bkFratB đủ 15 vòng: 0,6428 so với 0,6473 trên Colab, chênh 0,0045, nhỏ hơn sai số chuẩn 0,0080 (`bang_chung/1_sd_stgcn/KET_QUA_GPU_KAGGLE_28_12.txt`). Huấn luyện đủ vòng trên GPU không trùng từng bit, nên năm mô hình đã xong trên Colab được giữ nguyên, không huấn luyện lại trên Kaggle. Số luồng CPU không cố định (Kaggle 4 lõi, Colab 2 lõi). Chưa huấn luyện đối chiếu trên máy cá nhân ở lượt này; máy cá nhân chỉ đối chiếu SHA-256 của dữ liệu.
+- **Lượt bị ngắt.** Colab ngắt ba lần trong ngày (khoảng 12:17, 14:00 và 19:05). sfhh R0 11–25 và sfhh R0 21–35 bị ngắt khi đang huấn luyện nên chạy lại từ đầu, cùng seed. Không mô hình nào đã xong bị huấn luyện lại.
+- **Thời gian huấn luyện cao hơn ước tính.** Giao thức ước 0,73 giờ mỗi mô hình sfhh; hai mô hình đã xong mất 1,16 và 1,20 giờ.
