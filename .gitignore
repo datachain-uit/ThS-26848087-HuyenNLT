@@ -22,3 +22,7 @@ NHAT_KY_LAM_VIEC.md
 # Bản nháp, tài liệu Word đang soạn, ghi chú cá nhân: giữ trên máy
 ban_nhap/
 *.code-workspace
+
+# Dữ liệu Digg (điều khoản chỉ cho nghiên cứu): chỉ đưa script và manifest lên repo
+du_lieu_that/digg/
+*.pickle.gz
