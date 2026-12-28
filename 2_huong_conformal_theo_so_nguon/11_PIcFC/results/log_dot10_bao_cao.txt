@@ -1,0 +1,16 @@
+# Kết quả đợt 10: phủ dư và số nhóm hiệu dụng
+
+Sinh tự động từ 72/72 cấu hình chính, 12/12 cấu hình khối và 8/8 cấu hình phụ. SHA: {'GIAO_THUC_DOT10_SO_NHOM_HIEU_DUNG.md': '87fa5249674ee113', 'fcport2.py': '64bc3c06425334c6', 'dot7_mo_phong.py': 'f362a08e72e5c830', 'dot10_so_nhom_hieu_dung.py': '30faa56615e051a8'}.
+
+## Kết luận theo quy tắc đã khóa
+
+- **L1, bản lưới mịn: ĐẠT.** sai số tuyệt đối trung bình 0,46 điểm phần trăm (cần ≤ 0,60); 47/48 cấu hình lệch ≤ 1,5 điểm (cần ≥ 43/48).
+- **L2, bản lưới mịn: ĐẠT.** so với K thật: hiệu sai số -1,04 [-1,43; -0,71]; so với hằng số tốt nhất: hiệu sai số -0,70 [-0,95; -0,46] (cần cả hai cận trên < 0).
+- **L3, bản lưới mịn: KHÔNG đạt.** 11/16 bộ (K, σ, mô hình) có K*(240)/K*(30) trong [0,67; 1,50] (cần ≥ 12).
+- **L1, bản lưới gốc: ĐẠT.** sai số tuyệt đối trung bình 0,39 điểm phần trăm (cần ≤ 0,60); 70/72 cấu hình lệch ≤ 1,5 điểm (cần ≥ 65/72).
+- **L2, bản lưới gốc: ĐẠT.** so với K thật: hiệu sai số -0,92 [-1,21; -0,65]; so với hằng số tốt nhất: hiệu sai số -0,65 [-0,86; -0,44] (cần cả hai cận trên < 0).
+- **L3, bản lưới gốc: KHÔNG đạt.** 12/24 bộ (K, σ, mô hình) có K*(240)/K*(30) trong [0,67; 1,50] (cần ≥ 18).
+- **L4: KHÔNG đạt.** 60/72 cấu hình có phủ của PIc trừ công thức với K thật trong [−0,5; +2,0] điểm (cần ≥ 65/72); trung bình +1,09.
+- **L5: ĐẠT.** mô hình khối: sai số tuyệt đối trung bình 0,24 điểm (cần ≤ 1,00); 12/12 cấu hình lệch ≤ 1,5 điểm (cần ≥ 11/12).
+
+## Sai số dự báo phủ của PIc-FC, bản lưới mịn (điểm phần trăm)
