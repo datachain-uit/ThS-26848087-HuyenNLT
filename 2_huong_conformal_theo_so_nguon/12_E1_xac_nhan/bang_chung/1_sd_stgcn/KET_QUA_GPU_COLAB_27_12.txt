@@ -1,0 +1,7 @@
+Phần in ra của thu_GPU_Colab_27_12.py, chạy trên Colab (Tesla T4, driver 580.82.07, 2 lõi CPU) tối 27/12/2026. Dữ liệu thử, không phải kết quả.
+
+{"graph": "sfhh", "vong": 1, "so_mau_sinh": 4500, "sha256_du_lieu": "566e28417ebcc0d79fcd7767351e6a60f4e2a33a975c30a8f8466199749a2306", "giay": 55.0, "giay_moi_buoc": 0.1406, "gio_moi_mo_hinh": 0.73, "best_val": ["0.565"], "chat_luong": {"so_mau": 170, "trung_top_k": 0.4626, "sai_so_chuan": 0.02}, "gpu": "Tesla T4, 580.82.07", "moi_truong": "3.12.3 2.18.1 1.26.4 ['/physical_device:GPU:0']"}
+{"graph": "highSchool", "vong": 1, "so_mau_sinh": 4500, "sha256_du_lieu": "5827eb82984679ce095b504b7a37adf2233ec5d1467f95f540994c01863bdf88", "giay": 85.0, "giay_moi_buoc": 0.2555, "gio_moi_mo_hinh": 0.89, "best_val": ["0.579"], "chat_luong": {"so_mau": 170, "trung_top_k": 0.5009, "sai_so_chuan": 0.0213}, "gpu": "Tesla T4, 580.82.07", "moi_truong": "3.12.3 2.18.1 1.26.4 ['/physical_device:GPU:0']"}
+{"graph": "bkFratB", "vong": 15, "so_mau_sinh": 21200, "sha256_du_lieu": "39274360183b7d80bdcc9d49e5ee23159ae46650481291945056addc00811c71", "giay": 710.1, "giay_moi_buoc": 0.0364, "gio_moi_mo_hinh": 0.19, "best_val": ["0.683"], "chat_luong": {"so_mau": 800, "trung_top_k": 0.6473, "sai_so_chuan": 0.008}, "gpu": "Tesla T4, 580.82.07", "moi_truong": "3.12.3 2.18.1 1.26.4 ['/physical_device:GPU:0']"}
+Dữ liệu bkFratB trùng máy cá nhân: True
+Ước 9 mô hình: 5.4 giờ, chạy nối tiếp

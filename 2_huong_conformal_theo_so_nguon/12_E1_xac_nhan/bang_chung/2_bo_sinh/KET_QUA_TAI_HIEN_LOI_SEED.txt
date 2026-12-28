@@ -1,0 +1,12 @@
+Môi trường: Python 3.12.16, NumPy 1.26.4, ndlib 6.0.1
+
+A. Bản gốc, hai lần cùng lệnh, np.random.seed(42), 60 mẫu, đồ thị bkFratB
+   lần 1: SHA-256 064d77074bf2c358   lần 2: SHA-256 29981d9c1afe1b8b   KHÁC NHAU
+   mẫu có cùng tập nguồn ở hai lần chạy: 1/60; vị trí: [0]
+   dòng gây lỗi trong ndlib, DiffusionModel.__init__: np.random.seed(seed)
+
+B. Bộ lọc bùng phát, dòng 92 của sim_entire_mix_random.py: if sim.is_outbreak and len(sim.iterations) > num_frames:
+   m.is_outbreak là phương thức, bool = True; m.is_outbreak() trên lượt lây rỗng = False. Điều kiện luôn đúng, bộ lọc không có tác dụng.
+
+C. Bản đã sửa sinh_du_lieu_E1.py, hai lần cùng lệnh, vai thử
+   lần 1: SHA-256 def809238d26bad8   lần 2: SHA-256 def809238d26bad8   TRÙNG

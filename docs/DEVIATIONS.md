@@ -89,3 +89,11 @@ Khi ngưỡng vượt số nút nhiễm, code cũ gán kích thước tập bằ
 
 - **KT1 của `fcport.py` không đạt** (`11_PIcFC/KIEM_TRA_PIcFC.md`): 10/400 bài nhiều hòa lệch giữa lối tắt và tính trực tiếp; 0/700 bài thường và bài biên lệch. Nguyên nhân: cùng một tổng tính ở float32 theo hai thứ tự cộng khác nhau. KT2 và KT3 đạt. Theo quy tắc đã khóa, chưa đóng băng PIc-FC; bản sửa và quy tắc chọn ở `GIAO_THUC_DOT5_NGUONG.md`.
 - **Kết quả đợt 1–4 không tái lập chính xác giữa hai lần chạy cùng seed.** `predict_proba` của rừng ngẫu nhiên chạy đa luồng lệch cỡ 4·10^−16, làm mô hình F khớp khác đi. Ví dụ PIc-FC/PIc ở bkFratB R1-15, pow 0,3: 0,896 (đợt 3) và 0,866 (đợt 4). CI95 đã báo không gồm phần này. Các script từ đợt 5 gọi một luồng và làm tròn 10 chữ số; hai lần chạy thử trùng nhau.
+
+## Cập nhật 27/12/2026 (QĐ37–QĐ41, Review 27/12)
+
+- **H3 được tách thành H3a và H3b sau khi đã xem dữ liệu dev, trước khi khóa giao thức E1 (QĐ37).** H3a: PIc-FC nhỏ hơn bản tốt hơn trong TACH, TACH_X. H3b: không thua kém baseline hợp lệ tốt nhất, gồm QR_GB, biên 1,05. Lý do: ở đợt 8 và đợt 11, H3 cũ (cận trên < 0,95 so với đối thủ tốt nhất) chỉ đạt 1/9 ô vì QR_GB ngang PIc-FC. H3 cũ chỉ còn là chỉ số mô tả. Tuyên bố chính là H2 và H3a.
+- **Sửa hai chỗ trong thiết kế v2 (27/12)** khi gom bằng chứng (`2_huong_conformal_theo_so_nguon/12_E1_xac_nhan/bang_chung/README.md`):
+  - Lần chạy thử SD-STGCN 119 phút dùng Python 3.10 (theo log), không phải 3.12 như đã ghi.
+  - Rút ước tính "khoảng 12–16 CPU-giờ" cho khối LFR. Số đo được: mô phỏng 0,16 CPU-giờ; gồm cả đặc trưng và khớp bộ chấm điểm khoảng 5 CPU-giờ.
+- **Bộ Digg dựng từ bản sao trong repo topolstm chỉ dùng để kiểm quy trình dựng.** Kết quả ở E1 phải dùng bản gốc (QĐ39).

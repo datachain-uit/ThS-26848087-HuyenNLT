@@ -1,0 +1,65 @@
+{
+ "graph": "bkFratB",
+ "rz": "1-15",
+ "epoch": 15,
+ "sinh_huan_luyen": {
+  "giay": 85.4,
+  "ma": 0,
+  "ram_dinh_GB": 0.85
+ },
+ "sinh_the_gioi": {
+  "giay": 35.2,
+  "ma": 0,
+  "ram_dinh_GB": 0.85
+ },
+ "huan_luyen": {
+  "giay": 7161.7,
+  "ma": 0,
+  "ram_dinh_GB": 1.32
+ },
+ "cham_diem": {
+  "giay": 65.4,
+  "ma": 0,
+  "ram_dinh_GB": 1.32
+ },
+ "ban_E1_thu": {
+  "khoa": [
+   "ground_truth",
+   "inputs",
+   "logits",
+   "predictions"
+  ],
+  "so_mau": 8010,
+  "nguon_ngoai_vung_nhiem": 0,
+  "I_trung_vi": 15.0,
+  "k_it_nhat_nhieu_nhat": [
+   534,
+   534
+  ],
+  "trung_top_k": 0.6511,
+  "trung_top_k_xep_ngau_nhien": 0.5342,
+  "do_sau_du_moi_nguon_chia_I": 0.8827,
+  "nhu_tren_xep_ngau_nhien": 0.9248,
+  "do_sau_pow03_chia_I": 0.2744
+ },
+ "ban_tac_gia": {
+  "khoa": [
+   "ground_truth",
+   "inputs",
+   "logits",
+   "predictions"
+  ],
+  "so_mau": 8000,
+  "nguon_ngoai_vung_nhiem": 0,
+  "I_trung_vi": 15.0,
+  "k_it_nhat_nhieu_nhat": [
+   465,
+   584
+  ],
+  "trung_top_k": 0.651,
+  "trung_top_k_xep_ngau_nhien": 0.5359,
+  "do_sau_du_moi_nguon_chia_I": 0.879,
+  "nhu_tren_xep_ngau_nhien": 0.9223,
+  "do_sau_pow03_chia_I": 0.2778
+ }
+}

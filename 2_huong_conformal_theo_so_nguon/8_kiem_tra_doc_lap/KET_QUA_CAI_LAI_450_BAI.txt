@@ -1,0 +1,53 @@
+So bản cài thứ hai (cai_lai_picfc.py, SHA d321f5be1e9053ae) với fcport2.py (SHA 64bc3c06425334c6). Chạy lại ngày 27/12/2026, Python 3.10.12, NumPy 2.2.6.
+
+$ python cai_lai_picfc.py thuong 23120001 150
+lech_m         0/150 bài
+lech_tap       0/150 bài
+lech_max       0/150 bài
+lech_theta     0/150 bài
+nhieu_theta    125/150 bài
+trong          70/150 bài
+hoa            0/150 bài
+khong_lien     1/150 bài
+p_bang_alpha   22/150 bài
+ứng viên: 8567 | lệch theta: 0
+(151 giây)
+
+$ python cai_lai_picfc.py hoa_2 23120001 150
+lech_m         0/150 bài
+lech_tap       0/150 bài
+lech_max       0/150 bài
+lech_theta     0/150 bài
+nhieu_theta    133/150 bài
+trong          117/150 bài
+hoa            147/150 bài
+khong_lien     3/150 bài
+p_bang_alpha   20/150 bài
+ứng viên: 8407 | lệch theta: 0
+(32 giây)
+
+$ python cai_lai_picfc.py hoa_le 23120001 100
+lech_m         0/100 bài
+lech_tap       0/100 bài
+lech_max       0/100 bài
+lech_theta     0/100 bài
+nhieu_theta    86/100 bài
+trong          47/100 bài
+hoa            5/100 bài
+khong_lien     0/100 bài
+p_bang_alpha   11/100 bài
+ứng viên: 5423 | lệch theta: 0
+(27 giây)
+
+$ python cai_lai_picfc.py bien 23120001 50
+lech_m         0/50 bài
+lech_tap       0/50 bài
+lech_max       0/50 bài
+lech_theta     0/50 bài
+nhieu_theta    46/50 bài
+trong          34/50 bài
+hoa            0/50 bài
+khong_lien     1/50 bài
+p_bang_alpha   32/50 bài
+ứng viên: 2791 | lệch theta: 0
+(45 giây)

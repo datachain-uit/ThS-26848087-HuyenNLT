@@ -1,0 +1,14 @@
+# Môi trường của lượt chạy thử ngắn trên ba đồ thị ngày 27/12/2026: Python 3.12.3, Linux, không GPU (THU_BA_DO_THI_27_12.jsonl).
+# Trên GPU: thay tensorflow_cpu bằng tensorflow[and-cuda]==2.18.1.
+# Lượt 119 phút ngày 23/12 chạy ở môi trường khác: Python 3.10, NumPy 1.26.4, ndlib 6.0.1, networkx 3.4.2 (theo log và sổ dữ liệu); log không ghi phiên bản TensorFlow.
+h5py==3.16.0
+keras==3.16.0
+ml-dtypes==0.5.4
+ndlib==6.0.1
+networkx==3.4.2
+numpy==1.26.4
+pandas==3.0.6
+protobuf==5.29.6
+scikit-learn==1.10.0
+scipy==1.17.1
+tensorflow-cpu==2.18.1
