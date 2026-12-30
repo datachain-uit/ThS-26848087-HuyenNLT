@@ -1,0 +1,14 @@
+28/12 15:10:41 UTC == phiên mới, commit 6ef7b74, GPU Tesla T4
+Tesla T4
+28/12 15:10:41 UTC đã có bkFratB_R1-15, bỏ qua
+28/12 15:10:41 UTC đã có bkFratB_R11-25, bỏ qua
+28/12 15:10:41 UTC đã có bkFratB_R21-35, bỏ qua
+28/12 15:10:41 UTC đã có sfhh_R1-15, bỏ qua
+28/12 15:10:41 UTC đã có sfhh_R11-25, bỏ qua
+28/12 15:10:41 UTC đã có sfhh_R21-35, bỏ qua
+28/12 15:10:41 UTC đã có highSchool_R1-15, bỏ qua
+28/12 15:10:41 UTC bắt đầu highSchool_R11-25
+28/12 18:34:57 UTC xong highSchool_R11-25: 11419 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.5104, 'sai_so_chuan': 0.0075, 'trung_top_k_xep_ngau_nhien': 0.2744}, SHA dữ liệu 7b32c764a5a65363
+28/12 18:34:57 UTC bắt đầu highSchool_R21-35
+28/12 21:15:07 UTC xong highSchool_R21-35: 8754 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.4655, 'sai_so_chuan': 0.008, 'trung_top_k_xep_ngau_nhien': 0.1923}, SHA dữ liệu 297d49228f097a91
+28/12 21:15:07 UTC == xong cả 9 cấu hình; kết quả ở /kaggle/working/E1_mo_hinh/gpu1

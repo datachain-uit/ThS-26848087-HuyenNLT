@@ -1,0 +1,34 @@
+{
+ "graph": "sfhh",
+ "rz": "21-35",
+ "thu": false,
+ "commit": "6ef7b74",
+ "du_lieu": "sfhh_R21-35_huan_luyen_00.pickle.gz",
+ "sha256_du_lieu": "99e91a3cb6f00e6fe2647bfe4b1b8b85ff6b18c7fb59e58117b5c0ee671f6780",
+ "sieu_tham_so": {
+  "ks": 6,
+  "kt": 4,
+  "epoch": 15,
+  "start": 1
+ },
+ "seed": 50000,
+ "giay_huan_luyen": 6971.7,
+ "tensorflow": "2.18.1 ['/physical_device:GPU:0']",
+ "gpu": "Tesla T4, 580.178.04\nTesla T4, 580.178.04",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "luong": "2",
+ "checkpoint": {
+  "STGCN-931.data-00000-of-00001": "3c7228b985b1b1d959ad279ecacdefe8ef0bb6596414fa5ec225cceb577616ae",
+  "STGCN-931.index": "1c9364a1c1459dfa416bcd62630c8fd8d9297c520adbf6da7c5f6a3b86e04629",
+  "STGCN-931.meta": "986c3090b3b31cba51033830dab91081534cb9ca03a593ccdd730ddd88486bbd",
+  "checkpoint": "020e4772a48a38fce43535c663b8220d43cb2df0407111c59b3e6cf15e299c52"
+ },
+ "chat_luong_800_mau_kiem_tra": {
+  "so_mau": 800,
+  "nguon_ngoai_vung_nhiem": 0,
+  "trung_top_k": 0.5052,
+  "sai_so_chuan": 0.0078,
+  "trung_top_k_xep_ngau_nhien": 0.2129
+ }
+}

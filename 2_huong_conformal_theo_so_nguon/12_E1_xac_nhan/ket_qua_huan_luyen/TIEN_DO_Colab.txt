@@ -1,0 +1,25 @@
+28/12 02:42:58 UTC == phiên mới, commit aae2d26, GPU Tesla T4
+28/12 02:42:58 UTC bắt đầu bkFratB_R1-15
+28/12 02:57:03 UTC xong bkFratB_R1-15: 726 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.6291, 'sai_so_chuan': 0.0083, 'trung_top_k_xep_ngau_nhien': 0.5291}, SHA dữ liệu cdc4c17e3641d358
+28/12 02:57:03 UTC bắt đầu bkFratB_R11-25
+28/12 03:10:37 UTC xong bkFratB_R11-25: 706 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.5084, 'sai_so_chuan': 0.008, 'trung_top_k_xep_ngau_nhien': 0.3413}, SHA dữ liệu 5a07f9c8d92e4f03
+28/12 03:10:37 UTC bắt đầu bkFratB_R21-35
+28/12 03:23:08 UTC xong bkFratB_R21-35: 648 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.462, 'sai_so_chuan': 0.008, 'trung_top_k_xep_ngau_nhien': 0.2703}, SHA dữ liệu 2608f3c2211bfd9c
+28/12 03:23:08 UTC bắt đầu sfhh_R1-15
+28/12 04:44:47 UTC xong sfhh_R1-15: 4158 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.6676, 'sai_so_chuan': 0.0078, 'trung_top_k_xep_ngau_nhien': 0.4925}, SHA dữ liệu 296f0902f1ad6c52
+28/12 04:44:47 UTC bắt đầu sfhh_R11-25
+28/12 05:42:20 UTC == phiên mới, commit 9f52735, GPU Tesla T4
+28/12 05:42:21 UTC đã có bkFratB_R1-15, bỏ qua
+28/12 05:42:22 UTC đã có bkFratB_R11-25, bỏ qua
+28/12 05:42:22 UTC đã có bkFratB_R21-35, bỏ qua
+28/12 05:42:22 UTC đã có sfhh_R1-15, bỏ qua
+28/12 05:42:22 UTC bắt đầu sfhh_R11-25
+28/12 07:05:04 UTC xong sfhh_R11-25: 4335 giây, {'so_mau': 800, 'nguon_ngoai_vung_nhiem': 0, 'trung_top_k': 0.5672, 'sai_so_chuan': 0.0079, 'trung_top_k_xep_ngau_nhien': 0.3103}, SHA dữ liệu 066d4c797f61af42
+28/12 07:05:04 UTC bắt đầu sfhh_R21-35
+28/12 12:05:08 UTC == phiên mới, commit 9f52735, GPU không có
+28/12 12:05:09 UTC đã có bkFratB_R1-15, bỏ qua
+28/12 12:05:09 UTC đã có bkFratB_R11-25, bỏ qua
+28/12 12:05:09 UTC đã có bkFratB_R21-35, bỏ qua
+28/12 12:05:10 UTC đã có sfhh_R1-15, bỏ qua
+28/12 12:05:10 UTC đã có sfhh_R11-25, bỏ qua
+28/12 12:05:10 UTC bắt đầu sfhh_R21-35
