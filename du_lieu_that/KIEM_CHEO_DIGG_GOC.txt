@@ -1,0 +1,7 @@
+M20_tinh: 2810 chuỗi, 0 lỗi
+M20_theo_gio: 2810 chuỗi, 0 lỗi
+M30_tinh: 2789 chuỗi, 0 lỗi
+M30_theo_gio: 2789 chuỗi, 0 lỗi
+M40_tinh: 2715 chuỗi, 0 lỗi
+M40_theo_gio: 2715 chuỗi, 0 lỗi
+tổng 16628 chuỗi, 0 lỗi

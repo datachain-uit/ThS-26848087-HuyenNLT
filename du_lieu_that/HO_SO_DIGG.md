@@ -4,6 +4,21 @@ Chỉ dựng dữ liệu và đếm số nguồn. Chưa chạy phương pháp n�
 
 > **Cập nhật 27/12/2026 (QĐ39):** Digg được nhận làm khối kiểm tra độ bền với điều kiện dùng **bản gốc** từ trang chính thức. Mọi con số dưới đây tính trên bản sao topolstm, chỉ để kiểm quy trình dựng, và phải tính lại khi có bản gốc. Dữ liệu không đưa lên repo; SHA-256 ở `MANIFEST_DIGG.json`.
 
+## Bản gốc (29/12/2026): dùng cho E1
+- Đường tải trên trang chính thức của Lerman không còn hoạt động, nên lấy qua Netzschleuder `digg_votes` (từ chính trang đó, bản lưu 26/11/2013). Đủ 3.553 tin, 3.018.197 lượt bầu, 139.409 người, 1.731.658 liên kết.
+- Khớp bản sao topolstm: ghép được 3.553/3.553 tin theo dãy mốc giờ; 81.431 người dùng ánh xạ không mâu thuẫn; 100% trong 1.229.604 liên kết so được đều có trong bản gốc.
+- Dựng bằng `dung_digg_goc.py`, kiểm chéo bằng `kiem_cheo_digg_goc.py` (cách tính viết riêng): 16.628 chuỗi, 0 lỗi. SHA-256 ở `MANIFEST_DIGG_GOC.json`.
+- Bản gốc có ngày tạo liên kết. Bản **theo giờ** chỉ tính liên kết đã có khi người sau bầu, vì liên kết tạo sau thì không thể truyền tin. Bản **tĩnh** dùng mọi liên kết như bản sao, để xem độ nhạy. Chọn theo lý do này khi chưa chạy phương pháp nào.
+
+| Bản | Số chuỗi | Số chuỗi theo k = 1..10 | Nguồn chắc chắn | Tương quan hạng với k | Đoán đúng k nhiều nhất (k = 1–8) |
+|---|---|---|---|---|---|
+| **M = 20, theo giờ (chính)** | 2.810 | 67, 220, 341, 417, 391, 337, 230, 175, 130, 98 | 63% | 0,94 | 48% |
+| M = 20, tĩnh | 2.810 | 98, 265, 401, 461, 375, 297, 180, 158, 121, 86 | 63% | 0,94 | 55% |
+| M = 30, theo giờ | 2.789 | 16, 77, 140, 240, 282, 319, 289, 244, 203, 182 | 70% | 0,96 | 44% |
+| M = 40, theo giờ | 2.715 | 7, 28, 59, 127, 166, 203, 239, 248, 234, 198 | 74% | 0,96 | 44% |
+
+Mọi con số ở các phần dưới tính trên bản sao topolstm, chỉ để tra cứu.
+
 ## Nguồn gốc
 - Gốc: Digg 2009, Lerman & Ghosh, "Information Contagion: An Empirical Study of the Spread of News on Digg and Twitter Social Networks", ICWSM 2010, DOI 10.1609/icwsm.v4i1.14021. Điều khoản: chỉ dùng cho nghiên cứu, phải trích bài này, phải chấp nhận điều khoản trước khi tải.
 - Bản đang dùng: repo GitHub `vwz/topolstm`, commit 518b7894 (Wang et al., ICDM 2017). SHA-256 (16 ký tự): graph.txt 38a734003fd532ec, train.txt cbbd1a3ab8467878, test.txt 350e2c981d5d7667. Repo không có tệp LICENSE.
